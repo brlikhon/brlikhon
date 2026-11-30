@@ -22,110 +22,114 @@
 
 | # | Certification / Credential Title | Issuing Authority | Issued / Validity | Direct Issuer Verification |
 | :-: | :--- | :--- | :--- | :--- |
-| 1 | **Microsoft Certified: DevOps Engineer Expert** | Microsoft | Oct 2026 · Expires Oct 2027 | [🔗 Verify Credential](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/C138807F533113A8?sharingId=E46BBB4F9E6F75AA) (`C138807F533113A8`) |
-| 2 | **Professional Cloud DevOps Engineer Certification** | Google | Sep 2026 · Expires Sep 2028 | [🔗 Verify Credential](https://www.credly.com/badges/45dd6608-de12-4c3b-b181-0ff41dc53565/public_url) |
-| 3 | **Microsoft Certified: Azure Developer Associate** | Microsoft | Jul 2026 · Expires Aug 2027 | [🔗 Verify Credential](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/CB7F86B9BE58A28C) (`CB7F86B9BE58A28C`) |
-| 4 | **Professional Cloud Security Engineer Certification** | Google | May 2026 · Expires May 2028 | [🔗 Verify Credential](https://www.credly.com/badges/f42887f4-11cf-4f13-8b1c-42172fda5bc5/public_url) |
-| 5 | **Professional Security Operations Engineer Certification** | Google | Apr 2026 · Expires Apr 2028 | [🔗 Verify Credential](https://www.credly.com/badges/0448f773-917f-4a71-9bbb-eef88d0950a1/public_url) |
-| 6 | **Professional Machine Learning Engineer Certification** | Google | Apr 2026 · Expires Apr 2028 | [🔗 Verify Credential](https://www.credly.com/badges/f627640c-b8a9-4b2f-a0a3-dc3faf8391f7/public_url) |
-| 7 | **Microsoft Certified: Azure AI Engineer Associate** | Microsoft | Dec 2025 · Expires Dec 2026 | [🔗 Verify Credential](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/1DC091F8F58E3EC9?sharingId=E46BBB4F9E6F75AA) (`1DC091F8F58E3EC9`) |
-| 8 | **Microsoft Certified: Fabric Data Engineer Associate** | Microsoft | Feb 2026 · Expires Feb 2027 | [🔗 Verify Credential](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/CEFBD11D541BADCE?sharingId=E46BBB4F9E6F75AA) (`CEFBD11D541BADCE`) |
-| 9 | **Professional Cloud Database Engineer Certification** | Google | Feb 2026 · Expires Feb 2028 | [🔗 Verify Credential](https://www.credly.com/badges/3bdaf23b-b63d-4aeb-84de-7ea5f470d835/public_url) (`3bdaf23b-b63d-...`) |
-| 10 | **Build with Vertex Technical Expert** | Google | Jan 2026 | [🔗 Verify Credential](https://www.credly.com/badges/38364315-b8b0-4d44-81bb-d803e63c6869/public_url) |
-| 11 | **AI/ML Pre-sales Technical Expert Badge** | Google | Dec 2025 · Expires Dec 2026 | [🔗 Verify Credential](https://www.credly.com/badges/81abfe83-be0f-492e-a4e1-aeb1a244d4f0/public_url) (`81abfe83-be0f-...`) |
-| 12 | **Professional Data Engineer Certification** | Google | Dec 2025 · Expires Dec 2027 | [🔗 Verify Credential](https://www.credly.com/badges/59f867db-e18f-4a2b-a96b-05aff38df989/public_url) (`59f867db-e18f-...`) |
-| 13 | **Proofpoint Certified AI Data Security Specialist 2025** | Proofpoint | Dec 2025 | [🔗 Verify Credential](https://www.credly.com/badges/f9ef6d50-15e6-4b1b-94ad-b5a3b52bc405/public_url) |
-| 14 | **Google Cloud SecOps Technical Credential Assessment** | Google | Nov 2025 · Expires Nov 2027 | [🔗 Public Profile](https://www.skills.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2) · [Skillshop](https://skillshop.exceedlms.com/student/award/xCtk5Xc1yHqoRRRF2GnHX7cq) (`436076763`) |
-| 15 | **Google Cloud Certified Generative AI Leader** | Google | Nov 2025 · Expires Nov 2028 | [🔗 Verify Credential](https://www.credly.com/badges/5c2ac0d1-884f-40a3-8747-231d116baa23/public_url) (`5c2ac0d1-884f-...`) |
-| 16 | **GitHub Foundations** | GitHub | Jan 2025 · Expires Jan 2028 | [🔗 Verify Credential](https://www.credly.com/badges/6646c106-73a1-41f3-a658-41b27fef27a2/public_url) |
-| 17 | **Associate Cloud Engineer Certification** | Google | Dec 2024 · Expires Dec 2027 | [🔗 Verify Credential](https://www.credly.com/badges/ce775908-dd39-4bbb-8e4b-4b26c0ec2e4a/public_url) |
-| 18 | **Microsoft Certified: Azure Fundamentals** | Microsoft | Jun 2024 | [🔗 Verify Credential](https://learn.microsoft.com/api/credentials/share/en-us/brlikhon/96BF4A11C5426874?sharingId=ED3BA04CBAEEB99B) (`991980361`) |
-| 19 | **Oracle Cloud Infrastructure 2024 Generative AI Certified Professional** | Oracle | Jun 2024 | [🔗 Verify Credential](https://catalog-education.oracle.com/pls/certview/sharebadge?id=2365554B1181AA97E25327941B26728A36AAF4F8F2DB32C7869FA9EE5E17788F) (`2365554B1181AA...`) |
-| 20 | **Microsoft Certified: Azure AI Fundamentals** | Microsoft | May 2024 | [🔗 Verify Credential](https://learn.microsoft.com/api/credentials/share/en-us/brlikhon/B73C0BF1D43BB79F?sharingId=ED3BA04CBAEEB99B) (`B73C0BF1D43BB79F`) |
-| 21 | **Cloud Digital Leader Certification** | Google Cloud | Apr 2024 | [🔗 Verify Credential](https://www.credly.com/badges/ae5f2de2-50ad-45d8-8db9-537b80bcd323/public_url) (`ae5f2de2-50ad-...`) |
-| 22 | **Cloud Digital Leader** | Google | Mar 2024 · Expires Mar 2027 | [🔗 Verify Credential](https://www.credential.net/b066eced-7070-4562-923b-09f0d8cdf27f) (`b066eced-7070-...`) |
-| 23 | **Google Advanced Data Analytics Professional Certificate** | Google | Jul 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/LJ7T7TWANNLB) (`LJ7T7TWANNLB`) |
-| 24 | **Cybersecurity Essentials LFC108** | The Linux Foundation | Jul 2023 | [🔗 Verify Credential](https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/3143a877-940e-49ad-8d00-47f713d84438-md-bazlur-8c4cd94b-dee0-471b-b0ba-5e5eb74c475a-certificate.pdf) |
-| 25 | **LFC108: Cybersecurity Fundamentals** | The Linux Foundation | Jul 2023 | [🔗 Verify Credential](https://www.credly.com/badges/f682c5ed-b0a4-4f1b-b9bb-d5147b290de8/public_url) |
-| 26 | **Google Finance Data Analyst Professional Certificate Specialization** | Google | Nov 2022 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/A3H3KYPZ3H5A) (`A3H3KYPZ3H5A`) |
-| 27 | **Introduction to Kubernetes and Cloud Native Technologies PROFESSIONAL CERTIFICATE** | The Linux Foundation | Jun 2022 | [🔗 Verify Credential](https://credentials.edx.org/credentials/0662bc25e6e54c3a831faac80b8f1101/) (`0662bc25e6e54c...`) |
-| 28 | **Introduction to DevOps: Practices and Tools PROFESSIONAL CERTIFICATE** | The Linux Foundation | Jul 2022 | [🔗 Verify Credential](https://credentials.edx.org/credentials/fff0d6010d90464fa0ca573631c7b1ef/) |
-| 29 | **Oracle Cloud Infrastructure 2022 Certified Foundations Associate** | Oracle | Jul 2022 | [🔗 Verify Credential](https://catalog-education.oracle.com/pls/certview/sharebadge?id=EB8C006933BE1D4F432D8DFF2EF540EA29BC54383AC8236EA372E9906E1E49E4) |
-| 30 | **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** | Oracle | Active (2025) | [🔗 Verify Credential](https://www.linkedin.com/in/bazlur-rahman-likhon/details/certifications/) |
+| 1 | **Certified Partner Specialist Gemini Enterprise Deployment** | Google | Nov 2026 · Expires May 2027 | [🔗 Verify Credential](https://www.credly.com/badges/24ecaedd-012b-41da-bf6c-206f3095c155/public_url) |
+| 2 | **Certified Partner Specialist Gemini Enterprise Agent Development** | Google | Nov 2026 · Expires May 2027 | [🔗 Verify Credential](https://www.credly.com/badges/8b5ca94f-21fc-424b-97c3-6db2ab2f496d/public_url) |
+| 3 | **Microsoft Certified: DevOps Engineer Expert** | Microsoft | Oct 2026 · Expires Oct 2027 | [🔗 Verify Credential](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/C138807F533113A8?sharingId=E46BBB4F9E6F75AA) (`C138807F533113A8`) |
+| 4 | **Professional Cloud DevOps Engineer Certification** | Google | Sep 2026 · Expires Sep 2028 | [🔗 Verify Credential](https://www.credly.com/badges/45dd6608-de12-4c3b-b181-0ff41dc53565/public_url) |
+| 5 | **Microsoft Certified: Azure Developer Associate** | Microsoft | Jul 2026 · Expires Aug 2027 | [🔗 Verify Credential](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/CB7F86B9BE58A28C) (`CB7F86B9BE58A28C`) |
+| 6 | **Professional Cloud Security Engineer Certification** | Google | May 2026 · Expires May 2028 | [🔗 Verify Credential](https://www.credly.com/badges/f42887f4-11cf-4f13-8b1c-42172fda5bc5/public_url) |
+| 7 | **Professional Security Operations Engineer Certification** | Google | Apr 2026 · Expires Apr 2028 | [🔗 Verify Credential](https://www.credly.com/badges/0448f773-917f-4a71-9bbb-eef88d0950a1/public_url) |
+| 8 | **Professional Machine Learning Engineer Certification** | Google | Apr 2026 · Expires Apr 2028 | [🔗 Verify Credential](https://www.credly.com/badges/f627640c-b8a9-4b2f-a0a3-dc3faf8391f7/public_url) |
+| 9 | **Microsoft Certified: Azure AI Engineer Associate** | Microsoft | Dec 2025 · Expires Dec 2026 | [🔗 Verify Credential](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/1DC091F8F58E3EC9?sharingId=E46BBB4F9E6F75AA) (`1DC091F8F58E3EC9`) |
+| 10 | **Microsoft Certified: Fabric Data Engineer Associate** | Microsoft | Feb 2026 · Expires Feb 2027 | [🔗 Verify Credential](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/CEFBD11D541BADCE?sharingId=E46BBB4F9E6F75AA) (`CEFBD11D541BADCE`) |
+| 11 | **Professional Cloud Database Engineer Certification** | Google | Feb 2026 · Expires Feb 2028 | [🔗 Verify Credential](https://www.credly.com/badges/3bdaf23b-b63d-4aeb-84de-7ea5f470d835/public_url) (`3bdaf23b-b63d-...`) |
+| 12 | **Build with Vertex Technical Expert** | Google | Jan 2026 | [🔗 Verify Credential](https://www.credly.com/badges/38364315-b8b0-4d44-81bb-d803e63c6869/public_url) |
+| 13 | **AI/ML Pre-sales Technical Expert Badge** | Google | Dec 2025 · Expires Dec 2026 | [🔗 Verify Credential](https://www.credly.com/badges/81abfe83-be0f-492e-a4e1-aeb1a244d4f0/public_url) (`81abfe83-be0f-...`) |
+| 14 | **Professional Data Engineer Certification** | Google | Dec 2025 · Expires Dec 2027 | [🔗 Verify Credential](https://www.credly.com/badges/59f867db-e18f-4a2b-a96b-05aff38df989/public_url) (`59f867db-e18f-...`) |
+| 15 | **Proofpoint Certified AI Data Security Specialist 2025** | Proofpoint | Dec 2025 | [🔗 Verify Credential](https://www.credly.com/badges/f9ef6d50-15e6-4b1b-94ad-b5a3b52bc405/public_url) |
+| 16 | **Google Cloud SecOps Technical Credential Assessment** | Google | Nov 2025 · Expires Nov 2027 | [🔗 Public Profile](https://www.skills.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2) · [Skillshop](https://skillshop.exceedlms.com/student/award/xCtk5Xc1yHqoRRRF2GnHX7cq) (`436076763`) |
+| 17 | **Google Cloud Certified Generative AI Leader** | Google | Nov 2025 · Expires Nov 2028 | [🔗 Verify Credential](https://www.credly.com/badges/5c2ac0d1-884f-40a3-8747-231d116baa23/public_url) (`5c2ac0d1-884f-...`) |
+| 18 | **GitHub Foundations** | GitHub | Jan 2025 · Expires Jan 2028 | [🔗 Verify Credential](https://www.credly.com/badges/6646c106-73a1-41f3-a658-41b27fef27a2/public_url) |
+| 19 | **Associate Cloud Engineer Certification** | Google | Dec 2024 · Expires Dec 2027 | [🔗 Verify Credential](https://www.credly.com/badges/ce775908-dd39-4bbb-8e4b-4b26c0ec2e4a/public_url) |
+| 20 | **Microsoft Certified: Azure Fundamentals** | Microsoft | Jun 2024 | [🔗 Verify Credential](https://learn.microsoft.com/api/credentials/share/en-us/brlikhon/96BF4A11C5426874?sharingId=ED3BA04CBAEEB99B) (`991980361`) |
+| 21 | **Oracle Cloud Infrastructure 2024 Generative AI Certified Professional** | Oracle | Jun 2024 | [🔗 Verify Credential](https://catalog-education.oracle.com/pls/certview/sharebadge?id=2365554B1181AA97E25327941B26728A36AAF4F8F2DB32C7869FA9EE5E17788F) (`2365554B1181AA...`) |
+| 22 | **Microsoft Certified: Azure AI Fundamentals** | Microsoft | May 2024 | [🔗 Verify Credential](https://learn.microsoft.com/api/credentials/share/en-us/brlikhon/B73C0BF1D43BB79F?sharingId=ED3BA04CBAEEB99B) (`B73C0BF1D43BB79F`) |
+| 23 | **Cloud Digital Leader Certification** | Google Cloud | Apr 2024 | [🔗 Verify Credential](https://www.credly.com/badges/ae5f2de2-50ad-45d8-8db9-537b80bcd323/public_url) (`ae5f2de2-50ad-...`) |
+| 24 | **Cloud Digital Leader** | Google | Mar 2024 · Expires Mar 2027 | [🔗 Verify Credential](https://www.credential.net/b066eced-7070-4562-923b-09f0d8cdf27f) (`b066eced-7070-...`) |
+| 25 | **Google Advanced Data Analytics Professional Certificate** | Google | Jul 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/LJ7T7TWANNLB) (`LJ7T7TWANNLB`) |
+| 26 | **Cybersecurity Essentials LFC108** | The Linux Foundation | Jul 2023 | [🔗 Verify Credential](https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/3143a877-940e-49ad-8d00-47f713d84438-md-bazlur-8c4cd94b-dee0-471b-b0ba-5e5eb74c475a-certificate.pdf) |
+| 27 | **LFC108: Cybersecurity Fundamentals** | The Linux Foundation | Jul 2023 | [🔗 Verify Credential](https://www.credly.com/badges/f682c5ed-b0a4-4f1b-b9bb-d5147b290de8/public_url) |
+| 28 | **Google Finance Data Analyst Professional Certificate Specialization** | Google | Nov 2022 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/A3H3KYPZ3H5A) (`A3H3KYPZ3H5A`) |
+| 29 | **Introduction to Kubernetes and Cloud Native Technologies PROFESSIONAL CERTIFICATE** | The Linux Foundation | Jun 2022 | [🔗 Verify Credential](https://credentials.edx.org/credentials/0662bc25e6e54c3a831faac80b8f1101/) (`0662bc25e6e54c...`) |
+| 30 | **Introduction to DevOps: Practices and Tools PROFESSIONAL CERTIFICATE** | The Linux Foundation | Jul 2022 | [🔗 Verify Credential](https://credentials.edx.org/credentials/fff0d6010d90464fa0ca573631c7b1ef/) |
+| 31 | **Oracle Cloud Infrastructure 2022 Certified Foundations Associate** | Oracle | Jul 2022 | [🔗 Verify Credential](https://catalog-education.oracle.com/pls/certview/sharebadge?id=EB8C006933BE1D4F432D8DFF2EF540EA29BC54383AC8236EA372E9906E1E49E4) |
+| 32 | **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** | Oracle | Active (2025) | [🔗 Verify Credential](https://www.linkedin.com/in/bazlur-rahman-likhon/details/certifications/) |
 
 ---
 
-## 2. Google Cloud, Vertex AI, Qwiklabs & Google Career Credentials (67 Verified Credentials)
+## 2. Google Cloud, Vertex AI, Qwiklabs & Google Career Credentials (69 Verified Credentials)
 
 | # | Credential Title | Issuing Authority | Issued / Validity | Direct Verification & ID |
 | :-: | :--- | :--- | :--- | :--- |
-| 1 | **Professional Cloud DevOps Engineer Certification** | Google | Sep 2026 · Expires Sep 2028 | [🔗 Verify Credential](https://www.credly.com/badges/45dd6608-de12-4c3b-b181-0ff41dc53565/public_url) |
-| 2 | **Professional Cloud Security Engineer Certification** | Google | May 2026 · Expires May 2028 | [🔗 Verify Credential](https://www.credly.com/badges/f42887f4-11cf-4f13-8b1c-42172fda5bc5/public_url) |
-| 3 | **Google AI** | Google | Apr 2026 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/1QC4IJZP3T78) (`1QC4IJZP3T78`) |
-| 4 | **Professional Security Operations Engineer Certification** | Google | Apr 2026 · Expires Apr 2028 | [🔗 Verify Credential](https://www.credly.com/badges/0448f773-917f-4a71-9bbb-eef88d0950a1/public_url) |
-| 5 | **Professional Machine Learning Engineer Certification** | Google | Apr 2026 · Expires Apr 2028 | [🔗 Verify Credential](https://www.credly.com/badges/f627640c-b8a9-4b2f-a0a3-dc3faf8391f7/public_url) |
-| 6 | **CTS Jan 26 Badge** | Google | Feb 2026 | [🔗 Verify Credential](https://www.credly.com/badges/9724baad-cde5-4407-b55d-f4add292bec2/public_url) |
-| 7 | **Cloud Technical Series - OnBoard Edition** | Google Cloud Asia Pacific | Feb 2026 | [🔗 Verify Credential](https://googlecloudapac.accredible.com/416ce72b-eb4c-4ce4-a106-3795d69f3955) (`174338615`) |
-| 8 | **Professional Cloud Database Engineer Certification** | Google | Feb 2026 · Expires Feb 2028 | [🔗 Verify Credential](https://www.credly.com/badges/3bdaf23b-b63d-4aeb-84de-7ea5f470d835/public_url) (`3bdaf23b-b63d-...`) |
-| 9 | **Build with Vertex Technical Expert** | Google | Jan 2026 | [🔗 Verify Credential](https://www.credly.com/badges/38364315-b8b0-4d44-81bb-d803e63c6869/public_url) |
-| 10 | **AI/ML Pre-sales Technical Expert Badge** | Google | Dec 2025 · Expires Dec 2026 | [🔗 Verify Credential](https://www.credly.com/badges/81abfe83-be0f-492e-a4e1-aeb1a244d4f0/public_url) (`81abfe83-be0f-...`) |
-| 11 | **Professional Data Engineer Certification** | Google | Dec 2025 · Expires Dec 2027 | [🔗 Verify Credential](https://www.credly.com/badges/59f867db-e18f-4a2b-a96b-05aff38df989/public_url) (`59f867db-e18f-...`) |
-| 12 | **Google Cloud SecOps Technical Credential Assessment** | Google | Nov 2025 · Expires Nov 2027 | [🔗 Public Profile](https://www.skills.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2) · [Skillshop](https://skillshop.exceedlms.com/student/award/xCtk5Xc1yHqoRRRF2GnHX7cq) (`436076763`) |
-| 13 | **Google Cloud Certified Generative AI Leader** | Google | Nov 2025 · Expires Nov 2028 | [🔗 Verify Credential](https://www.credly.com/badges/5c2ac0d1-884f-40a3-8747-231d116baa23/public_url) (`5c2ac0d1-884f-...`) |
-| 14 | **Prepare Data for Looker Dashboards and Reports** | Google | Nov 2025 | [🔗 Verify Credential](https://www.skills.google/public_profiles/25a59cb7-cf28-41f1-8499-aca349b05609/badges/20045872) (`20045872`) |
-| 15 | **Google Cloud Security Summit (Asia Pacific)** | Google Cloud Security | Sep 2025 | [🔗 Verify Credential](https://www.credential.net/4b3086da-ed90-450f-8ec3-dd14591e4694) (`160630431`) |
-| 16 | **Advanced Large Language Model Agents MOOC, Spring 2025** | UC Berkeley, Google DeepMind, Meta FAIR | Jan 2025 · Expired Jul 2025 | [🔗 View on LinkedIn](https://www.linkedin.com/in/bazlur-rahman-likhon/details/certifications/) |
-| 17 | **Associate Cloud Engineer Certification** | Google | Dec 2024 · Expires Dec 2027 | [🔗 Verify Credential](https://www.credly.com/badges/ce775908-dd39-4bbb-8e4b-4b26c0ec2e4a/public_url) |
-| 18 | **Cloud Technical Series App Dev & Infrastructure Edition** | Google | Dec 2024 | [🔗 Verify Credential](https://www.credential.net/77660e90-a45f-4539-a786-f7cd08ace851) (`77660e90-a45f-...`) |
-| 19 | **Google Cloud Startup Summit (Asia Pacific)** | Google | Nov 2024 | [🔗 Verify Credential](https://www.credential.net/1b13ea92-47a3-45ad-bae0-07536077c425) |
-| 20 | **Google AI Essentials Badge** | Google | Jun 2024 | [🔗 Verify Credential](https://www.credly.com/go/w56Sei3TV56fABv4iqkJqA) (`w56Sei3TV56fABv4iqkJqA`) |
-| 21 | **Google AI Essentials** | Google | Jun 2024 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/records/9HL5P3877ATJ) (`9HL5P3877ATJ`) |
-| 22 | **Cloud Digital Leader Certification** | Google Cloud | Apr 2024 | [🔗 Verify Credential](https://www.credly.com/badges/ae5f2de2-50ad-45d8-8db9-537b80bcd323/public_url) (`ae5f2de2-50ad-...`) |
-| 23 | **Cloud Digital Leader** | Google | Mar 2024 · Expires Mar 2027 | [🔗 Verify Credential](https://www.credential.net/b066eced-7070-4562-923b-09f0d8cdf27f) (`b066eced-7070-...`) |
-| 24 | **The Google Cloud Fly Cup** | Google | Sep 2023 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/5060743) (`5060743`) |
-| 25 | **Google Advanced Data Analytics Specialization** | Google | Aug 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/QNXMX37UTV7W) (`QNXMX37UTV7W`) |
-| 26 | **Introduction to Generative AI Studio** | Google | Jul 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/certificate/4QG3GJCF5QT3) (`4QG3GJCF5QT3`) |
-| 27 | **Introduction to Generative AI** | Google | Jul 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/certificate/TWKN3CUD75CX) (`TWKN3CUD75CX`) |
-| 28 | **Introduction to Image Generation** | Google | Jul 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/certificate/WMHS5C5WVGV2) (`WMHS5C5WVGV2`) |
-| 29 | **Introduction to Large Language Models** | Google | Jul 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/certificate/9SE2XUSJTQKC) (`9SE2XUSJTQKC`) |
-| 30 | **Google Advanced Data Analytics Professional Certificate** | Google | Jul 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/LJ7T7TWANNLB) (`LJ7T7TWANNLB`) |
-| 31 | **The Nuts and Bolts of Machine Learning** | Google | Jul 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/certificate/43U3FGKHCNVX) (`43U3FGKHCNVX`) |
-| 32 | **Google Cybersecurity Certificate Badge** | Google | May 2023 | [🔗 Verify Credential](https://www.credly.com/badges/7de8895d-e163-452e-9fc1-c3eeb0e17cbf/) |
-| 33 | **Google Cybersecurity Specialization** | Google | May 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/BF42NMFLG43F) (`BF42NMFLG43F`) |
-| 34 | **Google Finance Data Analyst Professional Certificate Specialization** | Google | Nov 2022 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/A3H3KYPZ3H5A) (`A3H3KYPZ3H5A`) |
-| 35 | **Google Digital Marketing & E-commerce Certificate** | Google | Mar 2023 | [🔗 Verify Credential](https://www.credly.com/badges/a7d6f334-fa13-492b-911a-f9e3bd5bc8f9?fbclid) |
-| 36 | **Google Digital Marketing & E-commerce Specialization** | Google | Mar 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/HZ7VN8DBUJ2V) (`HZ7VN8DBUJ2V`) |
-| 37 | **Top contributor Google Cloud Community 2022** | Google | Jan 2023 | [🔗 Verify Credential](https://www.googlecloudcommunity.com/gc/News-Announcements/Google-Cloud-Community-Roundup-2022-Year-in-Review/td-p/509181) |
-| 38 | **The Google Cloud Fly Cup** | Google Cloud Skills Boost | Jan 2023 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/3166076) (`3166076`) |
-| 39 | **Intro to Infrastructure** | Google Cloud Skills Boost | Nov 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2835622) (`2835622`) |
-| 40 | **Cloud Hero BQML** | Google Cloud Skills Boost | Nov 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2846404) (`2846404`) |
-| 41 | **Cloud Hero BigQuery Skills** | Google Cloud Skills Boost | Nov 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2846507) (`2846507`) |
-| 42 | **Cloud Hero: Serverless ML** | Google Cloud Skills Boost | Nov 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2900822) (`2900822`) |
-| 43 | **Migrating Virtual Machines** | Google Cloud Skills Boost | Dec 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2937402) (`2937402`) |
-| 44 | **Google Cloud Next 2022 Hands-on Labs** | Google Cloud Skills Boost | Nov 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2868539) (`2868539`) |
-| 45 | **Google IT Support Certificate Badge** | Credly by Pearson | Oct 2022 | [🔗 Verify Credential](https://www.credly.com/badges/ba2d7df5-9071-4a7c-a8a9-a8b81e2e15a0/public_url) (`ba2d7df5-9071-...`) |
-| 46 | **Google IT Support Specialization** | Google | Oct 2022 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/LUFVDSPTJ2MX) (`LUFVDSPTJ2MX`) |
-| 47 | **Google Data Analytics Certificate Badge** | Credly by Pearson | Oct 2022 | [🔗 Verify Credential](https://www.credly.com/badges/55896218-200a-44c8-800c-d896410002a3/public_url) |
-| 48 | **Google Data Analytics Specialization** | Google | Oct 2022 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/NAWQM6XS2CXU) (`NAWQM6XS2CXU`) |
-| 49 | **Vertex AI** | Google Cloud Skills Boost | Oct 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2745923) (`2745923`) |
-| 50 | **Cloud Hero IAM** | Google Cloud Skills Boost | Sep 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2667081) (`2667081`) |
-| 51 | **#GoogleClout: Next Edition** | Qwiklabs | Oct 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2687009) (`2687009`) |
-| 52 | **Google IT Automation Certificate Badge** | Credly by Pearson | Oct 2022 | [🔗 Verify Credential](https://www.credly.com/badges/196c3a16-8036-40f6-99b2-5cf6ba3c3ea8/public_url) |
-| 53 | **Google IT Automation with Python Specialization** | Google | Oct 2022 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/B2RLCEGPDLP8) (`B2RLCEGPDLP8`) |
-| 54 | **GO! A startup & growth mindset challenge** | Google Cloud Skills Boost | Sep 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2649757) (`2649757`) |
-| 55 | **#GoogleClout Set 11 (10/10)** | Qwiklabs | Sep 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2611300) |
-| 56 | **#GoogleClout Set 10 (9/10)** | Qwiklabs | Sep 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2602028) |
-| 57 | **#GoogleClout Set 9 (8/10)** | Qwiklabs | Sep 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2601385) |
-| 58 | **Study Buddy - 2022** | Google Cloud Skills Boost | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2576969) (`2576969`) |
-| 59 | **#GoogleClout Set 8 (7/10)** | Qwiklabs | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2557277) |
-| 60 | **#GoogleClout Set 7** | Qwiklabs | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2548612) |
-| 61 | **#GoogleClout Set 6 (5/10)** | Qwiklabs | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2511252) |
-| 62 | **#GoogleClout Set 2, 1/10** | Qwiklabs | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2510290) |
-| 63 | **#GoogleClout Set 3 (2/10)** | Qwiklabs | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2504191) |
-| 64 | **#GoogleClout Set 5 (4/10)** | Qwiklabs | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2503696) |
-| 65 | **#GoogleClout Set 4 (3/10)** | Qwiklabs | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2502704) |
-| 66 | **Cloud Hero Kubernetes Skills** | Google Cloud Skills Boost | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2541482) (`2541482`) |
-| 67 | **Qubit by Qubit Introduction to Quantum Computing (with Google Quantum AI)** | The Coding School / Google Quantum AI | Oct 2023 – May 2024 | [🔗 Verify Credential](https://www.linkedin.com/in/bazlur-rahman-likhon/details/certifications/) |
+| 1 | **Certified Partner Specialist Gemini Enterprise Deployment** | Google | Nov 2026 · Expires May 2027 | [🔗 Verify Credential](https://www.credly.com/badges/24ecaedd-012b-41da-bf6c-206f3095c155/public_url) |
+| 2 | **Certified Partner Specialist Gemini Enterprise Agent Development** | Google | Nov 2026 · Expires May 2027 | [🔗 Verify Credential](https://www.credly.com/badges/8b5ca94f-21fc-424b-97c3-6db2ab2f496d/public_url) |
+| 3 | **Professional Cloud DevOps Engineer Certification** | Google | Sep 2026 · Expires Sep 2028 | [🔗 Verify Credential](https://www.credly.com/badges/45dd6608-de12-4c3b-b181-0ff41dc53565/public_url) |
+| 4 | **Professional Cloud Security Engineer Certification** | Google | May 2026 · Expires May 2028 | [🔗 Verify Credential](https://www.credly.com/badges/f42887f4-11cf-4f13-8b1c-42172fda5bc5/public_url) |
+| 5 | **Google AI** | Google | Apr 2026 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/1QC4IJZP3T78) (`1QC4IJZP3T78`) |
+| 6 | **Professional Security Operations Engineer Certification** | Google | Apr 2026 · Expires Apr 2028 | [🔗 Verify Credential](https://www.credly.com/badges/0448f773-917f-4a71-9bbb-eef88d0950a1/public_url) |
+| 7 | **Professional Machine Learning Engineer Certification** | Google | Apr 2026 · Expires Apr 2028 | [🔗 Verify Credential](https://www.credly.com/badges/f627640c-b8a9-4b2f-a0a3-dc3faf8391f7/public_url) |
+| 8 | **CTS Jan 26 Badge** | Google | Feb 2026 | [🔗 Verify Credential](https://www.credly.com/badges/9724baad-cde5-4407-b55d-f4add292bec2/public_url) |
+| 9 | **Cloud Technical Series - OnBoard Edition** | Google Cloud Asia Pacific | Feb 2026 | [🔗 Verify Credential](https://googlecloudapac.accredible.com/416ce72b-eb4c-4ce4-a106-3795d69f3955) (`174338615`) |
+| 10 | **Professional Cloud Database Engineer Certification** | Google | Feb 2026 · Expires Feb 2028 | [🔗 Verify Credential](https://www.credly.com/badges/3bdaf23b-b63d-4aeb-84de-7ea5f470d835/public_url) (`3bdaf23b-b63d-...`) |
+| 11 | **Build with Vertex Technical Expert** | Google | Jan 2026 | [🔗 Verify Credential](https://www.credly.com/badges/38364315-b8b0-4d44-81bb-d803e63c6869/public_url) |
+| 12 | **AI/ML Pre-sales Technical Expert Badge** | Google | Dec 2025 · Expires Dec 2026 | [🔗 Verify Credential](https://www.credly.com/badges/81abfe83-be0f-492e-a4e1-aeb1a244d4f0/public_url) (`81abfe83-be0f-...`) |
+| 13 | **Professional Data Engineer Certification** | Google | Dec 2025 · Expires Dec 2027 | [🔗 Verify Credential](https://www.credly.com/badges/59f867db-e18f-4a2b-a96b-05aff38df989/public_url) (`59f867db-e18f-...`) |
+| 14 | **Google Cloud SecOps Technical Credential Assessment** | Google | Nov 2025 · Expires Nov 2027 | [🔗 Public Profile](https://www.skills.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2) · [Skillshop](https://skillshop.exceedlms.com/student/award/xCtk5Xc1yHqoRRRF2GnHX7cq) (`436076763`) |
+| 15 | **Google Cloud Certified Generative AI Leader** | Google | Nov 2025 · Expires Nov 2028 | [🔗 Verify Credential](https://www.credly.com/badges/5c2ac0d1-884f-40a3-8747-231d116baa23/public_url) (`5c2ac0d1-884f-...`) |
+| 16 | **Prepare Data for Looker Dashboards and Reports** | Google | Nov 2025 | [🔗 Verify Credential](https://www.skills.google/public_profiles/25a59cb7-cf28-41f1-8499-aca349b05609/badges/20045872) (`20045872`) |
+| 17 | **Google Cloud Security Summit (Asia Pacific)** | Google Cloud Security | Sep 2025 | [🔗 Verify Credential](https://www.credential.net/4b3086da-ed90-450f-8ec3-dd14591e4694) (`160630431`) |
+| 18 | **Advanced Large Language Model Agents MOOC, Spring 2025** | UC Berkeley, Google DeepMind, Meta FAIR | Jan 2025 · Expired Jul 2025 | [🔗 View on LinkedIn](https://www.linkedin.com/in/bazlur-rahman-likhon/details/certifications/) |
+| 19 | **Associate Cloud Engineer Certification** | Google | Dec 2024 · Expires Dec 2027 | [🔗 Verify Credential](https://www.credly.com/badges/ce775908-dd39-4bbb-8e4b-4b26c0ec2e4a/public_url) |
+| 20 | **Cloud Technical Series App Dev & Infrastructure Edition** | Google | Dec 2024 | [🔗 Verify Credential](https://www.credential.net/77660e90-a45f-4539-a786-f7cd08ace851) (`77660e90-a45f-...`) |
+| 21 | **Google Cloud Startup Summit (Asia Pacific)** | Google | Nov 2024 | [🔗 Verify Credential](https://www.credential.net/1b13ea92-47a3-45ad-bae0-07536077c425) |
+| 22 | **Google AI Essentials Badge** | Google | Jun 2024 | [🔗 Verify Credential](https://www.credly.com/go/w56Sei3TV56fABv4iqkJqA) (`w56Sei3TV56fABv4iqkJqA`) |
+| 23 | **Google AI Essentials** | Google | Jun 2024 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/records/9HL5P3877ATJ) (`9HL5P3877ATJ`) |
+| 24 | **Cloud Digital Leader Certification** | Google Cloud | Apr 2024 | [🔗 Verify Credential](https://www.credly.com/badges/ae5f2de2-50ad-45d8-8db9-537b80bcd323/public_url) (`ae5f2de2-50ad-...`) |
+| 25 | **Cloud Digital Leader** | Google | Mar 2024 · Expires Mar 2027 | [🔗 Verify Credential](https://www.credential.net/b066eced-7070-4562-923b-09f0d8cdf27f) (`b066eced-7070-...`) |
+| 26 | **The Google Cloud Fly Cup** | Google | Sep 2023 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/5060743) (`5060743`) |
+| 27 | **Google Advanced Data Analytics Specialization** | Google | Aug 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/QNXMX37UTV7W) (`QNXMX37UTV7W`) |
+| 28 | **Introduction to Generative AI Studio** | Google | Jul 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/certificate/4QG3GJCF5QT3) (`4QG3GJCF5QT3`) |
+| 29 | **Introduction to Generative AI** | Google | Jul 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/certificate/TWKN3CUD75CX) (`TWKN3CUD75CX`) |
+| 30 | **Introduction to Image Generation** | Google | Jul 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/certificate/WMHS5C5WVGV2) (`WMHS5C5WVGV2`) |
+| 31 | **Introduction to Large Language Models** | Google | Jul 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/certificate/9SE2XUSJTQKC) (`9SE2XUSJTQKC`) |
+| 32 | **Google Advanced Data Analytics Professional Certificate** | Google | Jul 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/LJ7T7TWANNLB) (`LJ7T7TWANNLB`) |
+| 33 | **The Nuts and Bolts of Machine Learning** | Google | Jul 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/certificate/43U3FGKHCNVX) (`43U3FGKHCNVX`) |
+| 34 | **Google Cybersecurity Certificate Badge** | Google | May 2023 | [🔗 Verify Credential](https://www.credly.com/badges/7de8895d-e163-452e-9fc1-c3eeb0e17cbf/) |
+| 35 | **Google Cybersecurity Specialization** | Google | May 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/BF42NMFLG43F) (`BF42NMFLG43F`) |
+| 36 | **Google Finance Data Analyst Professional Certificate Specialization** | Google | Nov 2022 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/A3H3KYPZ3H5A) (`A3H3KYPZ3H5A`) |
+| 37 | **Google Digital Marketing & E-commerce Certificate** | Google | Mar 2023 | [🔗 Verify Credential](https://www.credly.com/badges/a7d6f334-fa13-492b-911a-f9e3bd5bc8f9?fbclid) |
+| 38 | **Google Digital Marketing & E-commerce Specialization** | Google | Mar 2023 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/HZ7VN8DBUJ2V) (`HZ7VN8DBUJ2V`) |
+| 39 | **Top contributor Google Cloud Community 2022** | Google | Jan 2023 | [🔗 Verify Credential](https://www.googlecloudcommunity.com/gc/News-Announcements/Google-Cloud-Community-Roundup-2022-Year-in-Review/td-p/509181) |
+| 40 | **The Google Cloud Fly Cup** | Google Cloud Skills Boost | Jan 2023 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/3166076) (`3166076`) |
+| 41 | **Intro to Infrastructure** | Google Cloud Skills Boost | Nov 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2835622) (`2835622`) |
+| 42 | **Cloud Hero BQML** | Google Cloud Skills Boost | Nov 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2846404) (`2846404`) |
+| 43 | **Cloud Hero BigQuery Skills** | Google Cloud Skills Boost | Nov 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2846507) (`2846507`) |
+| 44 | **Cloud Hero: Serverless ML** | Google Cloud Skills Boost | Nov 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2900822) (`2900822`) |
+| 45 | **Migrating Virtual Machines** | Google Cloud Skills Boost | Dec 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2937402) (`2937402`) |
+| 46 | **Google Cloud Next 2022 Hands-on Labs** | Google Cloud Skills Boost | Nov 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2868539) (`2868539`) |
+| 47 | **Google IT Support Certificate Badge** | Credly by Pearson | Oct 2022 | [🔗 Verify Credential](https://www.credly.com/badges/ba2d7df5-9071-4a7c-a8a9-a8b81e2e15a0/public_url) (`ba2d7df5-9071-...`) |
+| 48 | **Google IT Support Specialization** | Google | Oct 2022 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/LUFVDSPTJ2MX) (`LUFVDSPTJ2MX`) |
+| 49 | **Google Data Analytics Certificate Badge** | Credly by Pearson | Oct 2022 | [🔗 Verify Credential](https://www.credly.com/badges/55896218-200a-44c8-800c-d896410002a3/public_url) |
+| 50 | **Google Data Analytics Specialization** | Google | Oct 2022 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/NAWQM6XS2CXU) (`NAWQM6XS2CXU`) |
+| 51 | **Vertex AI** | Google Cloud Skills Boost | Oct 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2745923) (`2745923`) |
+| 52 | **Cloud Hero IAM** | Google Cloud Skills Boost | Sep 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2667081) (`2667081`) |
+| 53 | **#GoogleClout: Next Edition** | Qwiklabs | Oct 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2687009) (`2687009`) |
+| 54 | **Google IT Automation Certificate Badge** | Credly by Pearson | Oct 2022 | [🔗 Verify Credential](https://www.credly.com/badges/196c3a16-8036-40f6-99b2-5cf6ba3c3ea8/public_url) |
+| 55 | **Google IT Automation with Python Specialization** | Google | Oct 2022 | [🔗 Verify Credential](https://www.coursera.org/account/accomplishments/specialization/certificate/B2RLCEGPDLP8) (`B2RLCEGPDLP8`) |
+| 56 | **GO! A startup & growth mindset challenge** | Google Cloud Skills Boost | Sep 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2649757) (`2649757`) |
+| 57 | **#GoogleClout Set 11 (10/10)** | Qwiklabs | Sep 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2611300) |
+| 58 | **#GoogleClout Set 10 (9/10)** | Qwiklabs | Sep 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2602028) |
+| 59 | **#GoogleClout Set 9 (8/10)** | Qwiklabs | Sep 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2601385) |
+| 60 | **Study Buddy - 2022** | Google Cloud Skills Boost | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2576969) (`2576969`) |
+| 61 | **#GoogleClout Set 8 (7/10)** | Qwiklabs | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2557277) |
+| 62 | **#GoogleClout Set 7** | Qwiklabs | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2548612) |
+| 63 | **#GoogleClout Set 6 (5/10)** | Qwiklabs | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2511252) |
+| 64 | **#GoogleClout Set 2, 1/10** | Qwiklabs | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2510290) |
+| 65 | **#GoogleClout Set 3 (2/10)** | Qwiklabs | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2504191) |
+| 66 | **#GoogleClout Set 5 (4/10)** | Qwiklabs | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2503696) |
+| 67 | **#GoogleClout Set 4 (3/10)** | Qwiklabs | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2502704) |
+| 68 | **Cloud Hero Kubernetes Skills** | Google Cloud Skills Boost | Aug 2022 | [🔗 Verify Credential](https://www.cloudskillsboost.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2/badges/2541482) (`2541482`) |
+| 69 | **Qubit by Qubit Introduction to Quantum Computing (with Google Quantum AI)** | The Coding School / Google Quantum AI | Oct 2023 – May 2024 | [🔗 Verify Credential](https://www.linkedin.com/in/bazlur-rahman-likhon/details/certifications/) |
 
 ---
 

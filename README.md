@@ -417,7 +417,7 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><img width="20" src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud Logo" /> &nbsp;Google Cloud (9x Official Certifications + Expert Badges)</h4>
+      <h4><img width="20" src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud Logo" /> &nbsp;Google Cloud (9x Official Certifications + Partner Specialist &amp; Expert Badges)</h4>
       <ul>
         <li><strong>Professional Machine Learning Engineer</strong> — <a href="https://www.credly.com/badges/f627640c-b8a9-4b2f-a0a3-dc3faf8391f7/public_url">Verify on Credly</a></li>
         <li><strong>Professional Data Engineer</strong> — <a href="https://www.credly.com/badges/59f867db-e18f-4a2b-a96b-05aff38df989/public_url">Verify on Credly</a></li>
@@ -428,6 +428,8 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
         <li><strong>Associate Cloud Engineer</strong> — <a href="https://www.credly.com/badges/ce775908-dd39-4bbb-8e4b-4b26c0ec2e4a/public_url">Verify on Credly</a></li>
         <li><strong>Google Cloud Certified Generative AI Leader</strong> — <a href="https://www.credly.com/badges/5c2ac0d1-884f-40a3-8747-231d116baa23/public_url">Verify on Credly</a></li>
         <li><strong>Google Cloud Digital Leader</strong> — <a href="https://www.credly.com/badges/ae5f2de2-50ad-45d8-8db9-537b80bcd323/public_url">Verify on Credly</a></li>
+        <li><strong>Certified Partner Specialist Gemini Enterprise Deployment</strong> — <a href="https://www.credly.com/badges/24ecaedd-012b-41da-bf6c-206f3095c155/public_url">Verify on Credly</a></li>
+        <li><strong>Certified Partner Specialist Gemini Enterprise Agent Development</strong> — <a href="https://www.credly.com/badges/8b5ca94f-21fc-424b-97c3-6db2ab2f496d/public_url">Verify on Credly</a></li>
         <li><strong>Google Cloud SecOps Technical Credential</strong> — <a href="https://www.skills.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2">Public Profile</a> · <a href="https://skillshop.exceedlms.com/student/award/xCtk5Xc1yHqoRRRF2GnHX7cq">Skillshop</a></li>
         <li><strong>Build with Vertex Technical Expert</strong> — <a href="https://www.credly.com/badges/38364315-b8b0-4d44-81bb-d803e63c6869/public_url">Verify</a> · <strong>AI/ML Pre-sales Expert</strong> — <a href="https://www.credly.com/badges/81abfe83-be0f-492e-a4e1-aeb1a244d4f0/public_url">Verify</a></li>
       </ul>
@@ -472,7 +474,7 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
 </table>
 
 <details>
-<summary><b>🔗 Quick-Verify Top 35 Official Cloud, AI &amp; Security Credentials (Or Open CERTIFICATIONS.md for All 325+ Links)</b></summary>
+<summary><b>🔗 Quick-Verify Top 37 Official Cloud, AI &amp; Security Credentials (Or Open CERTIFICATIONS.md for All 325+ Links)</b></summary>
 <br/>
 
 | # | Official Certification / Specialization | Issuing Authority | Direct 1-Click Verification |
@@ -486,32 +488,34 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
 | 7 | **Associate Cloud Engineer** | Google Cloud | [🔗 Verify on Credly](https://www.credly.com/badges/ce775908-dd39-4bbb-8e4b-4b26c0ec2e4a/public_url) |
 | 8 | **Google Cloud Certified Generative AI Leader** | Google Cloud | [🔗 Verify on Credly](https://www.credly.com/badges/5c2ac0d1-884f-40a3-8747-231d116baa23/public_url) |
 | 9 | **Google Cloud Digital Leader** | Google Cloud | [🔗 Verify on Credly](https://www.credly.com/badges/ae5f2de2-50ad-45d8-8db9-537b80bcd323/public_url) |
-| 10 | **Google Cloud SecOps Technical Credential Assessment** | Google | [🔗 Public Profile](https://www.skills.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2) · [Skillshop](https://skillshop.exceedlms.com/student/award/xCtk5Xc1yHqoRRRF2GnHX7cq) |
-| 11 | **Build with Vertex Technical Expert** | Google Cloud | [🔗 Verify on Credly](https://www.credly.com/badges/38364315-b8b0-4d44-81bb-d803e63c6869/public_url) |
-| 12 | **AI/ML Pre-sales Technical Expert** | Google Cloud | [🔗 Verify on Credly](https://www.credly.com/badges/81abfe83-be0f-492e-a4e1-aeb1a244d4f0/public_url) |
-| 13 | **Microsoft Certified: DevOps Engineer Expert (AZ-400)** | Microsoft | [🔗 Verify (`C138807F533113A8`)](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/C138807F533113A8?sharingId=E46BBB4F9E6F75AA) |
-| 14 | **Microsoft Certified: Azure AI Engineer Associate (AI-102)** | Microsoft | [🔗 Verify (`1DC091F8F58E3EC9`)](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/1DC091F8F58E3EC9?sharingId=E46BBB4F9E6F75AA) |
-| 15 | **Microsoft Certified: Azure Developer Associate (AZ-204)** | Microsoft | [🔗 Verify (`CB7F86B9BE58A28C`)](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/CB7F86B9BE58A28C) |
-| 16 | **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** | Microsoft | [🔗 Verify (`CEFBD11D541BADCE`)](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/CEFBD11D541BADCE?sharingId=E46BBB4F9E6F75AA) |
-| 17 | **Microsoft Certified: Azure Fundamentals (AZ-900)** | Microsoft | [🔗 Verify (`96BF4A11C5426874`)](https://learn.microsoft.com/api/credentials/share/en-us/brlikhon/96BF4A11C5426874?sharingId=ED3BA04CBAEEB99B) |
-| 18 | **Microsoft Certified: Azure AI Fundamentals (AI-900)** | Microsoft | [🔗 Verify (`B73C0BF1D43BB79F`)](https://learn.microsoft.com/api/credentials/share/en-us/brlikhon/B73C0BF1D43BB79F?sharingId=ED3BA04CBAEEB99B) |
-| 19 | **Oracle Cloud Infrastructure 2024 Generative AI Certified Professional** | Oracle | [🔗 Verify on Oracle CertView](https://catalog-education.oracle.com/pls/certview/sharebadge?id=2365554B1181AA97E25327941B26728A36AAF4F8F2DB32C7869FA9EE5E17788F) |
-| 20 | **Oracle Cloud Infrastructure Certified Foundations Associate** | Oracle | [🔗 Verify on Oracle CertView](https://catalog-education.oracle.com/pls/certview/sharebadge?id=EB8C006933BE1D4F432D8DFF2EF540EA29BC54383AC8236EA372E9906E1E49E4) |
-| 21 | **Proofpoint Certified AI Data Security Specialist 2025** | Proofpoint | [🔗 Verify on Credly](https://www.credly.com/badges/f9ef6d50-15e6-4b1b-94ad-b5a3b52bc405/public_url) |
-| 22 | **Professional Certificate in Kubernetes &amp; Cloud Native Technologies** | The Linux Foundation | [🔗 Verify on edX](https://credentials.edx.org/credentials/0662bc25e6e54c3a831faac80b8f1101/) |
-| 23 | **Professional Certificate in DevOps: Practices &amp; Tools** | The Linux Foundation | [🔗 Verify on edX](https://credentials.edx.org/credentials/fff0d6010d90464fa0ca573631c7b1ef/) |
-| 24 | **LFC108: Cybersecurity Fundamentals** | The Linux Foundation | [🔗 Verify on Credly](https://www.credly.com/badges/f682c5ed-b0a4-4f1b-b9bb-d5147b290de8/public_url) |
-| 25 | **IBM RAG and Agentic AI Specialization** | IBM / Coursera | [🔗 Verify (`W140J0VFBSGP`)](https://www.coursera.org/account/accomplishments/specialization/W140J0VFBSGP) |
-| 26 | **Machine Learning Engineering for Production (MLOps) Specialization** | DeepLearning.AI | [🔗 Verify (`HZM2T7SESVSW`)](https://www.coursera.org/account/accomplishments/specialization/certificate/HZM2T7SESVSW) |
-| 27 | **AI for Medicine Specialization** | DeepLearning.AI | [🔗 Verify (`W2CEVRLE9IJ9`)](https://coursera-certificate-images.s3.amazonaws.com/W2CEVRLE9IJ9) |
-| 28 | **Machine Learning Specialization** | Stanford University | [🔗 Verify (`UEFXA9VQ6KHZ`)](https://www.coursera.org/account/accomplishments/specialization/certificate/UEFXA9VQ6KHZ) |
-| 29 | **CS50 Introduction to Cybersecurity** | Harvard University | [🔗 Verify on Harvard CS50](https://cs50.harvard.edu/certificates/c0888227-bb5a-4bea-8286-b6da2cf83b17) |
-| 30 | **Applied Cryptography Specialization (with Honors)** | University of Colorado | [🔗 Verify (`RY2T3JA4AMHM`)](https://www.coursera.org/account/accomplishments/specialization/certificate/RY2T3JA4AMHM) |
-| 31 | **AWS Partner: Generative AI Essentials &amp; Architecting** | Amazon Web Services | [🔗 Verify on Credly](https://www.credly.com/badges/5831c0ed-b468-45cd-8c16-5b7e2ae9a191/public_url) |
-| 32 | **AI Programming with Python Nanodegree (AWS ML Scholarship)** | AWS / Udacity | [🔗 Verify Certificate](https://confirm.udacity.com/e/9dee61fc-2dce-11ef-b159-7772bf8c4eaa) |
-| 33 | **Future AWS Business Intelligence Engineer** | AWS / Udacity | [🔗 Verify Certificate](https://www.udacity.com/certificate/e/44b74c5a-8144-11f0-a95d-d3cccc1aea34) |
-| 34 | **GitHub Foundations Certification** | GitHub | [🔗 Verify on Credly](https://www.credly.com/badges/6646c106-73a1-41f3-a658-41b27fef27a2/public_url) |
-| 35 | **Google Cloud Skills Public Profile (195+ Hands-On Badges)** | Google Cloud | [🔗 View Official Profile](https://www.skills.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2) |
+| 10 | **Certified Partner Specialist Gemini Enterprise Deployment** | Google | [🔗 Verify on Credly](https://www.credly.com/badges/24ecaedd-012b-41da-bf6c-206f3095c155/public_url) |
+| 11 | **Certified Partner Specialist Gemini Enterprise Agent Development** | Google | [🔗 Verify on Credly](https://www.credly.com/badges/8b5ca94f-21fc-424b-97c3-6db2ab2f496d/public_url) |
+| 12 | **Google Cloud SecOps Technical Credential Assessment** | Google | [🔗 Public Profile](https://www.skills.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2) · [Skillshop](https://skillshop.exceedlms.com/student/award/xCtk5Xc1yHqoRRRF2GnHX7cq) |
+| 13 | **Build with Vertex Technical Expert** | Google Cloud | [🔗 Verify on Credly](https://www.credly.com/badges/38364315-b8b0-4d44-81bb-d803e63c6869/public_url) |
+| 14 | **AI/ML Pre-sales Technical Expert** | Google Cloud | [🔗 Verify on Credly](https://www.credly.com/badges/81abfe83-be0f-492e-a4e1-aeb1a244d4f0/public_url) |
+| 15 | **Microsoft Certified: DevOps Engineer Expert (AZ-400)** | Microsoft | [🔗 Verify (`C138807F533113A8`)](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/C138807F533113A8?sharingId=E46BBB4F9E6F75AA) |
+| 16 | **Microsoft Certified: Azure AI Engineer Associate (AI-102)** | Microsoft | [🔗 Verify (`1DC091F8F58E3EC9`)](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/1DC091F8F58E3EC9?sharingId=E46BBB4F9E6F75AA) |
+| 17 | **Microsoft Certified: Azure Developer Associate (AZ-204)** | Microsoft | [🔗 Verify (`CB7F86B9BE58A28C`)](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/CB7F86B9BE58A28C) |
+| 18 | **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** | Microsoft | [🔗 Verify (`CEFBD11D541BADCE`)](https://learn.microsoft.com/api/credentials/share/en-us/MdBazlurRahmanLikhon-5970/CEFBD11D541BADCE?sharingId=E46BBB4F9E6F75AA) |
+| 19 | **Microsoft Certified: Azure Fundamentals (AZ-900)** | Microsoft | [🔗 Verify (`96BF4A11C5426874`)](https://learn.microsoft.com/api/credentials/share/en-us/brlikhon/96BF4A11C5426874?sharingId=ED3BA04CBAEEB99B) |
+| 20 | **Microsoft Certified: Azure AI Fundamentals (AI-900)** | Microsoft | [🔗 Verify (`B73C0BF1D43BB79F`)](https://learn.microsoft.com/api/credentials/share/en-us/brlikhon/B73C0BF1D43BB79F?sharingId=ED3BA04CBAEEB99B) |
+| 21 | **Oracle Cloud Infrastructure 2024 Generative AI Certified Professional** | Oracle | [🔗 Verify on Oracle CertView](https://catalog-education.oracle.com/pls/certview/sharebadge?id=2365554B1181AA97E25327941B26728A36AAF4F8F2DB32C7869FA9EE5E17788F) |
+| 22 | **Oracle Cloud Infrastructure Certified Foundations Associate** | Oracle | [🔗 Verify on Oracle CertView](https://catalog-education.oracle.com/pls/certview/sharebadge?id=EB8C006933BE1D4F432D8DFF2EF540EA29BC54383AC8236EA372E9906E1E49E4) |
+| 23 | **Proofpoint Certified AI Data Security Specialist 2025** | Proofpoint | [🔗 Verify on Credly](https://www.credly.com/badges/f9ef6d50-15e6-4b1b-94ad-b5a3b52bc405/public_url) |
+| 24 | **Professional Certificate in Kubernetes &amp; Cloud Native Technologies** | The Linux Foundation | [🔗 Verify on edX](https://credentials.edx.org/credentials/0662bc25e6e54c3a831faac80b8f1101/) |
+| 25 | **Professional Certificate in DevOps: Practices &amp; Tools** | The Linux Foundation | [🔗 Verify on edX](https://credentials.edx.org/credentials/fff0d6010d90464fa0ca573631c7b1ef/) |
+| 26 | **LFC108: Cybersecurity Fundamentals** | The Linux Foundation | [🔗 Verify on Credly](https://www.credly.com/badges/f682c5ed-b0a4-4f1b-b9bb-d5147b290de8/public_url) |
+| 27 | **IBM RAG and Agentic AI Specialization** | IBM / Coursera | [🔗 Verify (`W140J0VFBSGP`)](https://www.coursera.org/account/accomplishments/specialization/W140J0VFBSGP) |
+| 28 | **Machine Learning Engineering for Production (MLOps) Specialization** | DeepLearning.AI | [🔗 Verify (`HZM2T7SESVSW`)](https://www.coursera.org/account/accomplishments/specialization/certificate/HZM2T7SESVSW) |
+| 29 | **AI for Medicine Specialization** | DeepLearning.AI | [🔗 Verify (`W2CEVRLE9IJ9`)](https://coursera-certificate-images.s3.amazonaws.com/W2CEVRLE9IJ9) |
+| 30 | **Machine Learning Specialization** | Stanford University | [🔗 Verify (`UEFXA9VQ6KHZ`)](https://www.coursera.org/account/accomplishments/specialization/certificate/UEFXA9VQ6KHZ) |
+| 31 | **CS50 Introduction to Cybersecurity** | Harvard University | [🔗 Verify on Harvard CS50](https://cs50.harvard.edu/certificates/c0888227-bb5a-4bea-8286-b6da2cf83b17) |
+| 32 | **Applied Cryptography Specialization (with Honors)** | University of Colorado | [🔗 Verify (`RY2T3JA4AMHM`)](https://www.coursera.org/account/accomplishments/specialization/certificate/RY2T3JA4AMHM) |
+| 33 | **AWS Partner: Generative AI Essentials &amp; Architecting** | Amazon Web Services | [🔗 Verify on Credly](https://www.credly.com/badges/5831c0ed-b468-45cd-8c16-5b7e2ae9a191/public_url) |
+| 34 | **AI Programming with Python Nanodegree (AWS ML Scholarship)** | AWS / Udacity | [🔗 Verify Certificate](https://confirm.udacity.com/e/9dee61fc-2dce-11ef-b159-7772bf8c4eaa) |
+| 35 | **Future AWS Business Intelligence Engineer** | AWS / Udacity | [🔗 Verify Certificate](https://www.udacity.com/certificate/e/44b74c5a-8144-11f0-a95d-d3cccc1aea34) |
+| 36 | **GitHub Foundations Certification** | GitHub | [🔗 Verify on Credly](https://www.credly.com/badges/6646c106-73a1-41f3-a658-41b27fef27a2/public_url) |
+| 37 | **Google Cloud Skills Public Profile (195+ Hands-On Badges)** | Google Cloud | [🔗 View Official Profile](https://www.skills.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2) |
 
 <p align="center"><a href="./CERTIFICATIONS.md"><b>📜 View All 325+ Verified Certifications, University Credentials &amp; Direct Links in CERTIFICATIONS.md →</b></a></p>
 
