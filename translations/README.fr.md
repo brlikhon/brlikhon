@@ -24,7 +24,7 @@
   <a href="https://www.linkedin.com/in/bazlur-rahman-likhon/"><img src="https://img.shields.io/badge/LinkedIn-1.5K%2B_Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Profil LinkedIn de Md Bazlur Rahman Likhon" /></a>
   <a href="https://medium.com/@br.likhon"><img src="https://img.shields.io/badge/Medium-Articles_IA-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Articles d'ingénierie IA sur Medium" /></a>
   <a href="https://wa.me/8801606549236"><img src="https://img.shields.io/badge/WhatsApp-Direct-059669?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Contacter sur WhatsApp" /></a>
-  <a href="mailto:contact@brlikhon.tech?subject=Demande%20de%20D%C3%A9mo%20IA%20Entreprise"><img src="https://img.shields.io/badge/Email-contact%40brlikhon.tech-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Envoyer un e-mail à contact@brlikhon.tech" /></a>
+  <a href="mailto:bazlikhon@gmail.com?subject=Demande%20de%20D%C3%A9mo%20IA%20Entreprise"><img src="https://img.shields.io/badge/Email-bazlikhon%40gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Envoyer un e-mail à bazlikhon@gmail.com" /></a>
   <a href="../CERTIFICATIONS.md"><img src="https://img.shields.io/badge/Registre_V%C3%A9rifi%C3%A9-325%2B_Certifications-0D9488?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Consulter les 325+ certifications vérifiées" /></a>
 </p>
 
@@ -43,7 +43,7 @@ Domaines d'excellence : **Gemini Enterprise (`Google Agentspace`), Vertex AI Age
 ## Produits d'IA d'Entreprise en Production (Démonstration en Direct sur Demande)
 
 > **🏢 Solutions Commerciales en Production :** Les plateformes ci-dessous sont des **produits d'entreprise actifs déployés dans les secteurs des médias, de la santé, des télécommunications, de la banque, du commerce et de la sécurité**. Afin de protéger la propriété intellectuelle et la confidentialité des clients, **seules les fonctionnalités métier, les garanties de gouvernance et les résultats opérationnels sont présentés publiquement**.  
-> 👉 **Évaluez ces solutions pour votre organisation :** **[📅 Planifier une Démo Exécutive](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 Demander une Présentation](mailto:contact@brlikhon.tech?subject=Demande%20de%20D%C3%A9mo%20Produit%20IA%20Entreprise)**
+> 👉 **Évaluez ces solutions pour votre organisation :** **[📅 Planifier une Démo Exécutive](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 Demander une Présentation](mailto:bazlikhon@gmail.com?subject=Demande%20de%20D%C3%A9mo%20Produit%20IA%20Entreprise)**
 
 ### 1. 📰 Ask Prothom Alo — Plateforme Multimodale d'IA Éditoriale & Recherche en Temps Réel
 - **Déploiement Entreprise :** Au service du plus grand groupe de presse du Bangladesh.
@@ -99,7 +99,7 @@ Domaines d'excellence : **Gemini Enterprise (`Google Agentspace`), Vertex AI Age
 ## Contact & Demande de Démonstration Produit
 
 - 📅 **Réserver une Démo Produit ou Consultation (30 min) :** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.tech/discovery)
-- 📧 **E-mails Professionnels :** [contact@brlikhon.tech](mailto:contact@brlikhon.tech) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
+- 📧 **E-mails Professionnels :** [bazlikhon@gmail.com](mailto:bazlikhon@gmail.com) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
 - 💬 **WhatsApp / Téléphone Direct :** [+880 1606-549236](https://wa.me/8801606549236)
 - 💼 **LinkedIn :** [linkedin.com/in/bazlur-rahman-likhon](https://www.linkedin.com/in/bazlur-rahman-likhon/) · 🌐 **Site Web :** [brlikhon.tech](https://brlikhon.tech)
 

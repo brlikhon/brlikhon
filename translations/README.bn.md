@@ -24,7 +24,7 @@
   <a href="https://www.linkedin.com/in/bazlur-rahman-likhon/"><img src="https://img.shields.io/badge/LinkedIn-1.5K%2B_Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="লিঙ্কডইনে যুক্ত হোন" /></a>
   <a href="https://medium.com/@br.likhon"><img src="https://img.shields.io/badge/Medium-Engineering_Articles-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="মিডিয়ামে এআই ইঞ্জিনিয়ারিং প্রবন্ধ পড়ুন" /></a>
   <a href="https://wa.me/8801606549236"><img src="https://img.shields.io/badge/WhatsApp-Direct_Chat-059669?style=for-the-badge&logo=whatsapp&logoColor=white" alt="হোয়াটসঅ্যাপে যোগাযোগ করুন" /></a>
-  <a href="mailto:contact@brlikhon.tech?subject=Enterprise%20AI%20Product%20Demo%20Inquiry"><img src="https://img.shields.io/badge/Email-contact%40brlikhon.tech-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="ইমেইল পাঠান" /></a>
+  <a href="mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Product%20Demo%20Inquiry"><img src="https://img.shields.io/badge/Email-bazlikhon%40gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="ইমেইল পাঠান" /></a>
   <a href="../CERTIFICATIONS.md"><img src="https://img.shields.io/badge/Verified_Registry-325%2B_Certifications-0D9488?style=for-the-badge&logo=checkmarx&logoColor=white" alt="সকল ৩২৫+ ভেরিফায়েড সার্টিফিকেশন দেখুন" /></a>
 </p>
 
@@ -43,7 +43,7 @@
 ## এন্টারপ্রাইজে চলমান কমার্শিয়াল এআই প্রোডাক্টসমূহ (লাইভ ডেমোর জন্য উপলব্ধ)
 
 > **🏢 প্রোডাকশন এন্টারপ্রাইজ প্রোডাক্ট — লাইভ ডেমোর জন্য অনুরোধ করুন:** নিচের প্ল্যাটফর্মগুলো **সংবাদমাধ্যম, হাসপাতাল ও স্বাস্থ্যসেবা, টেলিকমিউনিকেশন, ব্যাংকিং, রিটেইল এবং কর্পোরেট সিকিউরিটি খাতে সরাসরি সেবা প্রদানকারী কমার্শিয়াল এন্টারপ্রাইজ প্রোডাক্ট**। ক্লায়েন্টের গোপনীয়তা ও প্রোপ্রাইটরি মেধাস্বত্ব (IP) সুরক্ষার স্বার্থে এখানে শুধুমাত্র **প্রোডাক্টের মূল ফিচার, নিরাপত্তা/গভর্ন্যান্স সক্ষমতা এবং ব্যবসায়িক ফলাফল** তুলে ধরা হয়েছে।  
-> 👉 **আপনার প্রতিষ্ঠানের জন্য লাইভ প্রোডাক্ট ডেমো দেখতে:** **[📅 লাইভ ডেমো শিডিউল করুন](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 ডেমোর জন্য ইমেইল করুন](mailto:contact@brlikhon.tech?subject=Enterprise%20AI%20Product%20Live%20Demo%20Request)**
+> 👉 **আপনার প্রতিষ্ঠানের জন্য লাইভ প্রোডাক্ট ডেমো দেখতে:** **[📅 লাইভ ডেমো শিডিউল করুন](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 ডেমোর জন্য ইমেইল করুন](mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Product%20Live%20Demo%20Request)**
 
 ### ১. 📰 Ask Prothom Alo — এন্টারপ্রাইজ মাল্টিমোডাল এআই নিউজ ও রিয়েল-টাইম সার্চ প্ল্যাটফর্ম
 - **এন্টারপ্রাইজ ডিপ্লয়মেন্ট:** বাংলাদেশের সর্ববৃহৎ সংবাদমাধ্যম প্রতিষ্ঠানের জন্য নির্মিত ও পরিচালিত।
@@ -99,7 +99,7 @@
 ## যোগাযোগ ও এন্টারপ্রাইজ প্রোডাক্ট লাইভ ডেমো বুকিং
 
 - 📅 **লাইভ প্রোডাক্ট ডেমো / ৩০ মিনিটের কনসালটেশন কল:** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.tech/discovery)
-- 📧 **ইমেইল:** [contact@brlikhon.tech](mailto:contact@brlikhon.tech) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
+- 📧 **ইমেইল:** [bazlikhon@gmail.com](mailto:bazlikhon@gmail.com) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
 - 💬 **হোয়াটসঅ্যাপ / সরাসরি ফোন:** [+880 1606-549236](https://wa.me/8801606549236)
 - 💼 **লিঙ্কডইন:** [linkedin.com/in/bazlur-rahman-likhon](https://www.linkedin.com/in/bazlur-rahman-likhon/) · 🌐 **ওয়েবসাইট:** [brlikhon.tech](https://brlikhon.tech)
 

@@ -24,7 +24,7 @@
   <a href="https://www.linkedin.com/in/bazlur-rahman-likhon/"><img src="https://img.shields.io/badge/LinkedIn-1.5K%2B_ネットワーク-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedInプロフィールを見る" /></a>
   <a href="https://medium.com/@br.likhon"><img src="https://img.shields.io/badge/Medium-技術記事-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="MediumでAIエンジニアリング記事を読む" /></a>
   <a href="https://wa.me/8801606549236"><img src="https://img.shields.io/badge/WhatsApp-ダイレクト連絡-059669?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsAppで連絡する" /></a>
-  <a href="mailto:contact@brlikhon.tech?subject=Enterprise%20AI%20Product%20Demo%20Inquiry"><img src="https://img.shields.io/badge/メール-contact%40brlikhon.tech-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="contact@brlikhon.tech にメールを送る" /></a>
+  <a href="mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Product%20Demo%20Inquiry"><img src="https://img.shields.io/badge/メール-bazlikhon%40gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="bazlikhon@gmail.com にメールを送る" /></a>
   <a href="../CERTIFICATIONS.md"><img src="https://img.shields.io/badge/公式認定一覧-325%2B_認定証明リンク-0D9488?style=for-the-badge&logo=checkmarx&logoColor=white" alt="325件以上の公式認定証明リンク一覧を見る" /></a>
 </p>
 
@@ -43,7 +43,7 @@
 ## 稼働中の法人向けエンタープライズAI製品（エグゼクティブ・ライブデモ対応）
 
 > **🏢 本番稼働中の商用エンタープライズ製品：** 以下に掲載するプラットフォームは、**報道・メディア、医療・病院、通信、銀行・金融、小売、法人セキュリティ分野で実際に企業顧客へ提供されている商用プロダクト**です。顧客の機密情報および知的財産（IP）保護のため、公開ページでは**製品機能、セキュリティ・ガバナンス基準、およびビジネス導入効果のみ**を記載しております。  
-> 👉 **貴社向けの製品ライブデモのお申し込み：** **[📅 オンラインでライブデモを予約する](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 メールで製品デモを依頼する](mailto:contact@brlikhon.tech?subject=Enterprise%20AI%20Product%20Live%20Demo%20Request)**
+> 👉 **貴社向けの製品ライブデモのお申し込み：** **[📅 オンラインでライブデモを予約する](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 メールで製品デモを依頼する](mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Product%20Live%20Demo%20Request)**
 
 ### 1. 📰 Ask Prothom Alo — マルチモーダル報道AIアシスタント＆リアルタイム検索基盤
 - **エンタープライズ導入実績：** バングラデシュ最大の報道・メディア機関にて本番稼働中。
@@ -99,7 +99,7 @@
 ## お問い合わせ・法人向け製品ライブデモのご予約
 
 - 📅 **30分間のライブ製品デモ／アーキテクチャ相談予約：** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.tech/discovery)
-- 📧 **ビジネス用メール：** [contact@brlikhon.tech](mailto:contact@brlikhon.tech) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
+- 📧 **ビジネス用メール：** [bazlikhon@gmail.com](mailto:bazlikhon@gmail.com) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
 - 💬 **WhatsApp / 直通電話：** [+880 1606-549236](https://wa.me/8801606549236)
 - 💼 **LinkedIn：** [linkedin.com/in/bazlur-rahman-likhon](https://www.linkedin.com/in/bazlur-rahman-likhon/) · 🌐 **Webサイト：** [brlikhon.tech](https://brlikhon.tech)
 

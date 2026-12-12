@@ -24,7 +24,7 @@
   <a href="https://www.linkedin.com/in/bazlur-rahman-likhon/"><img src="https://img.shields.io/badge/LinkedIn-1.5K%2B_专业人脉-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="在 LinkedIn 上联系 Md Bazlur Rahman Likhon" /></a>
   <a href="https://medium.com/@br.likhon"><img src="https://img.shields.io/badge/Medium-技术专栏-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="在 Medium 阅读 AI 工程技术文章" /></a>
   <a href="https://wa.me/8801606549236"><img src="https://img.shields.io/badge/WhatsApp-在线沟通-059669?style=for-the-badge&logo=whatsapp&logoColor=white" alt="通过 WhatsApp 联系" /></a>
-  <a href="mailto:contact@brlikhon.tech?subject=Enterprise%20AI%20Product%20Demo%20Inquiry"><img src="https://img.shields.io/badge/商务邮箱-contact%40brlikhon.tech-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="发送邮件至 contact@brlikhon.tech" /></a>
+  <a href="mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Product%20Demo%20Inquiry"><img src="https://img.shields.io/badge/商务邮箱-bazlikhon%40gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="发送邮件至 bazlikhon@gmail.com" /></a>
   <a href="../CERTIFICATIONS.md"><img src="https://img.shields.io/badge/官方证书库-325%2B_权威认证链接-0D9488?style=for-the-badge&logo=checkmarx&logoColor=white" alt="查看全部 325+ 项官方权威证书验证链接" /></a>
 </p>
 
@@ -43,7 +43,7 @@
 ## 在服企业级商业 AI 产品矩阵（支持预约实时产品演示 Live Demo）
 
 > **🏢 面向企业生产环境的商业化产品：** 以下展示的系统均为**正在服务新闻传媒、医疗健康、电信通信、商业银行、零售电商与企业安防客户的成熟商业产品**。为严格保护客户商业机密与产品知识产权，公开资料仅展示**核心产品功能、安全治理标准与商业价值**。  
-> 👉 **为您的机构预约专属产品演示：** **[📅 在线预约高管级实时演示](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 发送商务演示申请邮件](mailto:contact@brlikhon.tech?subject=Enterprise%20AI%20Product%20Live%20Demo%20Request)**
+> 👉 **为您的机构预约专属产品演示：** **[📅 在线预约高管级实时演示](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 发送商务演示申请邮件](mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Product%20Live%20Demo%20Request)**
 
 ### 1. 📰 Ask Prothom Alo — 企业级多模态 AI 新闻助手与实时检索平台
 - **企业服务规模：** 服务孟加拉国规模最大的新闻媒体集团。
@@ -99,7 +99,7 @@
 ## 预约企业级产品演示与商务合作
 
 - 📅 **预约 30 分钟实时产品演示 / 架构咨询：** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.tech/discovery)
-- 📧 **商务邮箱：** [contact@brlikhon.tech](mailto:contact@brlikhon.tech) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
+- 📧 **商务邮箱：** [bazlikhon@gmail.com](mailto:bazlikhon@gmail.com) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
 - 💬 **WhatsApp / 直线电话：** [+880 1606-549236](https://wa.me/8801606549236)
 - 💼 **领英 (LinkedIn)：** [linkedin.com/in/bazlur-rahman-likhon](https://www.linkedin.com/in/bazlur-rahman-likhon/) · 🌐 **官方网站：** [brlikhon.tech](https://brlikhon.tech)
 

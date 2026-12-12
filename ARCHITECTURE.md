@@ -42,6 +42,6 @@ All commercial AI platforms delivered across media, healthcare, telecommunicatio
 ## 4. Schedule an Executive Product Demo or Security Review
 
 - **📅 Live Demo & Architecture Consultation:** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.tech/discovery)
-- **📧 Enterprise Inquiries:** [contact@brlikhon.tech](mailto:contact@brlikhon.tech) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
+- **📧 Enterprise Inquiries:** [bazlikhon@gmail.com](mailto:bazlikhon@gmail.com) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
 - **📜 325+ Verified Certifications Registry:** [CERTIFICATIONS.md](./CERTIFICATIONS.md)
 - **⬅ Return to Main Portfolio:** [README.md](./README.md)

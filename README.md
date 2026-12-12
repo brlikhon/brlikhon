@@ -38,7 +38,7 @@
   <a href="https://www.linkedin.com/in/bazlur-rahman-likhon/"><img src="https://img.shields.io/badge/LinkedIn-1.5K%2B_Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Md Bazlur Rahman Likhon on LinkedIn" /></a>
   <a href="https://medium.com/@br.likhon"><img src="https://img.shields.io/badge/Medium-Engineering_Articles-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Read AI Engineering Articles by Md Bazlur Rahman Likhon on Medium" /></a>
   <a href="https://wa.me/8801606549236"><img src="https://img.shields.io/badge/WhatsApp-Direct_Chat-059669?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Message Md Bazlur Rahman Likhon on WhatsApp" /></a>
-  <a href="mailto:contact@brlikhon.tech?subject=Enterprise%20AI%20Architecture%20%26%20Consultation%20Inquiry"><img src="https://img.shields.io/badge/Email-contact%40brlikhon.tech-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Md Bazlur Rahman Likhon at contact@brlikhon.tech" /></a>
+  <a href="mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Architecture%20%26%20Consultation%20Inquiry"><img src="https://img.shields.io/badge/Email-bazlikhon%40gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Md Bazlur Rahman Likhon at bazlikhon@gmail.com" /></a>
   <a href="https://brlikhon.tech"><img src="https://img.shields.io/badge/Website-brlikhon.tech-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio Website brlikhon.tech" /></a>
 </p>
 
@@ -92,7 +92,7 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
 ## Enterprise-Serving AI Products & Flagship Portfolio
 
 > **🏢 Enterprise Production Systems & Commercial AI Portfolio:** The flagship platforms showcased below are **production enterprise systems** actively serving organizations across news media, healthcare, telecommunications, banking, retail, corporate security, and agriculture. To protect client confidentiality and proprietary intellectual property, **only product capabilities, security/governance standards, and business outcomes are listed publicly** *(proprietary platforms delivered at **[Upstra Communications Limited](https://upstra.com)** are attributed directly to Upstra)*.  
-> 👉 **Custom Enterprise AI Architecture & Independent Product Inquiries:** **[📅 Book an Executive Consultation](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 Contact via Email](mailto:contact@brlikhon.tech?subject=Enterprise%20AI%20Architecture%20Inquiry)**
+> 👉 **Custom Enterprise AI Architecture & Independent Product Inquiries:** **[📅 Book an Executive Consultation](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 Contact via Email](mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Architecture%20Inquiry)**
 
 <table>
   <tr>
@@ -237,7 +237,7 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
 
 ### Complete Enterprise Product & Engineering Catalog (30+ Additional Systems)
 
-> **📩 Live Product Demonstrations:** Any commercial product below marked **Enterprise Product** is actively deployable for corporate, banking, healthcare, retail, or industrial environments. **[Contact for a tailored live demo](mailto:contact@brlikhon.tech?subject=Enterprise%20Product%20Demo%20Inquiry)**.
+> **📩 Live Product Demonstrations:** Any commercial product below marked **Enterprise Product** is actively deployable for corporate, banking, healthcare, retail, or industrial environments. **[Contact for a tailored live demo](mailto:bazlikhon@gmail.com?subject=Enterprise%20Product%20Demo%20Inquiry)**.
 
 <details>
 <summary><b>👁️ Computer Vision, Biometrics, Workplace Intelligence &amp; Surveillance Products (11 Systems)</b></summary>
@@ -574,7 +574,7 @@ As an <b>Enterprise Agent Engineer</b> and <b>Senior AI Engineer</b>, Md Bazlur 
 <details>
 <summary><b>Can our organization request a live demo of MedOps CareLoop, Live Voice Translation, or Biometric/Document AI products?</b></summary>
 <br/>
-Yes. Platforms including MedOps CareLoop HMS (Closed-Loop Population Health &amp; Hospital Management), Live Voice Translation (50+ languages), Conversational Analytics BI, Enterprise Grounded Search, GuardZone, WorkStation Monitoring, LunchGate, FaceTrack AI, Banking KYC Face Match, and Sovereign Document OCR Suites are production enterprise-serving products. Executive teams can schedule a tailored live product demonstration via <a href="https://cal.com/brlikhon.tech/discovery">cal.com/brlikhon.tech/discovery</a> or <a href="mailto:contact@brlikhon.tech?subject=Enterprise%20Product%20Demo%20Request">contact@brlikhon.tech</a>.
+Yes. Platforms including MedOps CareLoop HMS (Closed-Loop Population Health &amp; Hospital Management), Live Voice Translation (50+ languages), Conversational Analytics BI, Enterprise Grounded Search, GuardZone, WorkStation Monitoring, LunchGate, FaceTrack AI, Banking KYC Face Match, and Sovereign Document OCR Suites are production enterprise-serving products. Executive teams can schedule a tailored live product demonstration via <a href="https://cal.com/brlikhon.tech/discovery">cal.com/brlikhon.tech/discovery</a> or <a href="mailto:bazlikhon@gmail.com?subject=Enterprise%20Product%20Demo%20Request">bazlikhon@gmail.com</a>.
 </details>
 
 <details>
@@ -592,7 +592,7 @@ Yes. Dedicated localized editions are available directly inside this repository 
 <details>
 <summary><b>How can enterprises in the US, UK, Europe, APAC, or the Middle East engage a Senior Cloud and AI Engineer?</b></summary>
 <br/>
-Global organizations can request an enterprise product licensing/customization demo, commission fixed-scope AI and multi-cloud architecture engagements, or engage Md Bazlur Rahman Likhon as a Principal / Senior Cloud and AI Engineer across international timezones. Book directly at <a href="https://cal.com/brlikhon.tech/discovery">cal.com/brlikhon.tech/discovery</a> or email <a href="mailto:contact@brlikhon.tech">contact@brlikhon.tech</a> / <a href="mailto:br.likhon@gmail.com">br.likhon@gmail.com</a>.
+Global organizations can request an enterprise product licensing/customization demo, commission fixed-scope AI and multi-cloud architecture engagements, or engage Md Bazlur Rahman Likhon as a Principal / Senior Cloud and AI Engineer across international timezones. Book directly at <a href="https://cal.com/brlikhon.tech/discovery">cal.com/brlikhon.tech/discovery</a> or email <a href="mailto:bazlikhon@gmail.com">bazlikhon@gmail.com</a> / <a href="mailto:br.likhon@gmail.com">br.likhon@gmail.com</a>.
 </details>
 
 ---
@@ -611,7 +611,7 @@ Global organizations can request an enterprise product licensing/customization d
       <a href="https://upstra.com">Upstra Communications Limited</a> <em>(Google Cloud Premier Partner)</em> · Dhaka, Bangladesh · Serving US, UK, EU, APAC &amp; Middle East</p>
       <p>
         📅 <strong>Live Demo &amp; Discovery Call:</strong> <a href="https://cal.com/brlikhon.tech/discovery">cal.com/brlikhon.tech/discovery</a><br/>
-        📧 <strong>Direct Emails:</strong> <a href="mailto:contact@brlikhon.tech">contact@brlikhon.tech</a> &nbsp;·&nbsp; <a href="mailto:br.likhon@gmail.com">br.likhon@gmail.com</a><br/>
+        📧 <strong>Direct Emails:</strong> <a href="mailto:bazlikhon@gmail.com">bazlikhon@gmail.com</a> &nbsp;·&nbsp; <a href="mailto:br.likhon@gmail.com">br.likhon@gmail.com</a><br/>
         💬 <strong>WhatsApp / Direct Phone:</strong> <a href="https://wa.me/8801606549236">+880 1606-549236</a><br/>
         💼 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/bazlur-rahman-likhon/">linkedin.com/in/bazlur-rahman-likhon</a> &nbsp;·&nbsp;
         ✍️ <strong>Medium:</strong> <a href="https://medium.com/@br.likhon">@br.likhon</a> &nbsp;·&nbsp;

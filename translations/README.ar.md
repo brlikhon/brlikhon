@@ -24,7 +24,7 @@
   <a href="https://www.linkedin.com/in/bazlur-rahman-likhon/"><img src="https://img.shields.io/badge/LinkedIn-1.5K%2B_Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="تواصل عبر LinkedIn" /></a>
   <a href="https://medium.com/@br.likhon"><img src="https://img.shields.io/badge/Medium-Engineering_Articles-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="مقالات هندسة الذكاء الاصطناعي على Medium" /></a>
   <a href="https://wa.me/8801606549236"><img src="https://img.shields.io/badge/WhatsApp-Direct_Chat-059669?style=for-the-badge&logo=whatsapp&logoColor=white" alt="تواصل مباشر عبر WhatsApp" /></a>
-  <a href="mailto:contact@brlikhon.tech?subject=Enterprise%20AI%20Product%20Demo%20Inquiry"><img src="https://img.shields.io/badge/Email-contact%40brlikhon.tech-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="البريد الإلكتروني الرسمي" /></a>
+  <a href="mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Product%20Demo%20Inquiry"><img src="https://img.shields.io/badge/Email-bazlikhon%40gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="البريد الإلكتروني الرسمي" /></a>
   <a href="../CERTIFICATIONS.md"><img src="https://img.shields.io/badge/Verified_Registry-325%2B_Certifications-0D9488?style=for-the-badge&logo=checkmarx&logoColor=white" alt="سجل الشهادات المعتمدة الكامل (أكثر من 325 شهادة)" /></a>
 </p>
 
@@ -45,7 +45,7 @@
 ## المنتجات المؤسسية الحية (متاحة لطلب عرض تجريبي تنفيذي — Live Demo)
 
 > **🏢 منتجات تجارية تخدم المؤسسات فعلياً:** جميع الأنظمة المعروضة أدناه هي **منتجات مؤسسية إنتاجية تخدم قطاعات الإعلام، الرعاية الصحية، الاتصالات، البنوك، التجزئة، والأمن المؤسسي**. حفاظاً على الملكية الفكرية وسرية العملاء، يتم عرض **مزايا المنتجات وقدرات الحوكمة والعائد التجاري فقط**.  
-> 👈 **لطلب عرض تجريبي مباشر لمؤسستكم:** **[📅 احجز عرضاً تجريبياً عبر Cal.com](https://cal.com/brlikhon.tech/discovery)** أو **[📧 راسلنا عبر البريد الرسمي](mailto:contact@brlikhon.tech?subject=Enterprise%20AI%20Demo%20Request%20-%20MENA)**.
+> 👈 **لطلب عرض تجريبي مباشر لمؤسستكم:** **[📅 احجز عرضاً تجريبياً عبر Cal.com](https://cal.com/brlikhon.tech/discovery)** أو **[📧 راسلنا عبر البريد الرسمي](mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Demo%20Request%20-%20MENA)**.
 
 ### 1. 📰 منصة Ask Prothom Alo — المساعد الإخباري الذكي ومنصة البحث الفوري متعدد الوسائط
 - **النطاق المؤسسي:** يخدم أكبر مؤسسة إعلامية وإخبارية في بنغلاديش بكفاءة إنتاجية عالية.
@@ -104,7 +104,7 @@
 ## التواصل وحجز العروض التجريبية والاستشارات المؤسسية
 
 - 📅 **حجز عرض تجريبي للمنتجات أو مكالمة استشارية (30 دقيقة):** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.tech/discovery)
-- 📧 **البريد الإلكتروني الرسمي:** [contact@brlikhon.tech](mailto:contact@brlikhon.tech) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
+- 📧 **البريد الإلكتروني الرسمي:** [bazlikhon@gmail.com](mailto:bazlikhon@gmail.com) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
 - 💬 **واتساب / هاتف مباشر:** [+880 1606-549236](https://wa.me/8801606549236)
 - 💼 **لينكدإن:** [linkedin.com/in/bazlur-rahman-likhon](https://www.linkedin.com/in/bazlur-rahman-likhon/) · 🌐 **الموقع:** [brlikhon.tech](https://brlikhon.tech)
 

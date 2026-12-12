@@ -24,7 +24,7 @@
   <a href="https://www.linkedin.com/in/bazlur-rahman-likhon/"><img src="https://img.shields.io/badge/LinkedIn-1.5K%2B_Netzwerk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn-Profil von Md Bazlur Rahman Likhon" /></a>
   <a href="https://medium.com/@br.likhon"><img src="https://img.shields.io/badge/Medium-Engineering_Artikel-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Fachartikel auf Medium lesen" /></a>
   <a href="https://wa.me/8801606549236"><img src="https://img.shields.io/badge/WhatsApp-Direktkontakt-059669?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Direktkontakt per WhatsApp" /></a>
-  <a href="mailto:contact@brlikhon.tech?subject=Enterprise%20KI-Produktdemo%20Anfrage"><img src="https://img.shields.io/badge/E--Mail-contact%40brlikhon.tech-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="E-Mail an contact@brlikhon.tech senden" /></a>
+  <a href="mailto:bazlikhon@gmail.com?subject=Enterprise%20KI-Produktdemo%20Anfrage"><img src="https://img.shields.io/badge/E--Mail-bazlikhon%40gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="E-Mail an bazlikhon@gmail.com senden" /></a>
   <a href="../CERTIFICATIONS.md"><img src="https://img.shields.io/badge/Zertifikatsregister-325%2B_Verifiziert-0D9488?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Alle 325+ verifizierten Zertifikate einsehen" /></a>
 </p>
 
@@ -43,7 +43,7 @@ Kernschwerpunkte: **Gemini Enterprise (`Google Agentspace`), Vertex AI Agent Bui
 ## Produktive Enterprise-KI-Lösungen (Live-Demo für Unternehmen verfügbar)
 
 > **🏢 Kommerzielle Enterprise-Produkte im Live-Einsatz:** Die nachfolgenden Plattformen sind **produktive Unternehmenslösungen, die aktiv Kunden in den Bereichen Medien, Gesundheitswesen, Telekommunikation, Bankwesen, Handel und Unternehmenssicherheit bedienen**. Zum Schutz des geistigen Eigentums und der Vertraulichkeit unserer Unternehmenskunden werden öffentlich ausschließlich **Leistungsmerkmale, Sicherheits-/Governance-Garantien und Geschäftsergebnisse** dargestellt.  
-> 👉 **Live-Präsentation für Ihr Unternehmen anfordern:** **[📅 Executive Live-Demo buchen](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 Produktvorstellung per E-Mail anfragen](mailto:contact@brlikhon.tech?subject=Anfrage%20Enterprise%20KI-Live-Demo)**
+> 👉 **Live-Präsentation für Ihr Unternehmen anfordern:** **[📅 Executive Live-Demo buchen](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 Produktvorstellung per E-Mail anfragen](mailto:bazlikhon@gmail.com?subject=Anfrage%20Enterprise%20KI-Live-Demo)**
 
 ### 1. 📰 Ask Prothom Alo — Multimodale Enterprise-Nachrichten-KI & Echtzeit-Suchplattform
 - **Produktivbetrieb:** Im Einsatz beim größten Nachrichten- und Medienunternehmen Bangladeschs.
@@ -99,7 +99,7 @@ Kernschwerpunkte: **Gemini Enterprise (`Google Agentspace`), Vertex AI Agent Bui
 ## Kontakt & Enterprise Live-Demo Vereinbaren
 
 - 📅 **Produkt-Live-Demo oder 30-Minuten-Beratung buchen:** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.tech/discovery)
-- 📧 **Geschäftliche E-Mail:** [contact@brlikhon.tech](mailto:contact@brlikhon.tech) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
+- 📧 **Geschäftliche E-Mail:** [bazlikhon@gmail.com](mailto:bazlikhon@gmail.com) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
 - 💬 **WhatsApp / Direkttelefon:** [+880 1606-549236](https://wa.me/8801606549236)
 - 💼 **LinkedIn:** [linkedin.com/in/bazlur-rahman-likhon](https://www.linkedin.com/in/bazlur-rahman-likhon/) · 🌐 **Web:** [brlikhon.tech](https://brlikhon.tech) · *Sprachen: Englisch (C2), Bengalisch (Muttersprache), Deutsch (A2)*
 
