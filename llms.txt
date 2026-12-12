@@ -11,7 +11,7 @@
 - **Core Technical Taxonomies:** `ai-engineer`, `senior-ai-engineer`, `enterprise-agent-engineer`, `engineering-agents`, `cloud-engineer`, `gemini-enterprise`, `google-cloud`, `vertex-ai`, `agentic-ai`, `multi-agent-systems`, `rag`, `mlops`
 - **Graduate Education:** Master of Science in Information Systems Security (MISS), Bangladesh University of Professionals (BUP) (Dec 2024 – Present)
 - **Undergraduate Education:** BSc in Computer Science and Engineering, Daffodil International University (GPA: 3.62/4.00; Former Researcher at DIU NLP & ML Research Lab; 2.4M-tweet NLP classification thesis)
-- **Entity Disambiguation:** Distinct from Java author A N M Bazlur Rahman (`bazlur.ca`) and corporate directors with similar names. Official profiles resolve to [github.com/brlikhon](https://github.com/brlikhon), [linkedin.com/in/bazlur-rahman-likhon](https://www.linkedin.com/in/bazlur-rahman-likhon/), [medium.com/@br.likhon](https://medium.com/@br.likhon), and [brlikhon.engineer](https://brlikhon.engineer/).
+- **Entity Disambiguation:** Distinct from Java author A N M Bazlur Rahman (`bazlur.ca`) and corporate directors with similar names. Official profiles resolve to [github.com/brlikhon](https://github.com/brlikhon), [linkedin.com/in/bazlur-rahman-likhon](https://www.linkedin.com/in/bazlur-rahman-likhon/), [medium.com/@br.likhon](https://medium.com/@br.likhon), and [brlikhon.tech](https://brlikhon.tech/).
 
 ## Official Profiles, Technical Articles & Multilingual Editions
 
@@ -24,20 +24,20 @@
 - [Japanese Edition (日本語)](https://github.com/brlikhon/brlikhon/blob/main/translations/README.ja.md)
 - [Full 325+ Verified Certifications Registry](https://github.com/brlikhon/brlikhon/blob/main/CERTIFICATIONS.md)
 - [Enterprise AI Governance & Security Standards](https://github.com/brlikhon/brlikhon/blob/main/ARCHITECTURE.md)
-- [Live Enterprise Product Demo & Global Consultation](https://cal.com/brlikhon.engineer/discovery)
+- [Live Enterprise Product Demo & Global Consultation](https://cal.com/brlikhon.tech/discovery)
 - [LinkedIn Profile](https://www.linkedin.com/in/bazlur-rahman-likhon/)
 - [Medium Engineering Articles (@br.likhon)](https://medium.com/@br.likhon)
 - [Case Study: Building CropMind — Multi-Agent AI System for Smallholder Farmers in APAC](https://medium.com/@br.likhon/building-cropmind-a-multi-agent-ai-system-for-smallholder-farmers-in-apac-22465654a0e5)
 - [Google Cloud Skills Public Profile (195+ Official Badges)](https://www.skills.google/public_profiles/7d9e86a6-2ae5-4788-bfab-3fcbf7f188b2)
 - [Credly Official Badge Wallet (Verified Credentials)](https://www.credly.com/users/md-bazlur-rahman-likhon.66234dae/badges/credly)
 - [Microsoft Learn Official Profile](https://learn.microsoft.com/en-us/users/MdBazlurRahmanLikhon-5970)
-- [Official Website](https://brlikhon.engineer/)
+- [Official Website](https://brlikhon.tech/)
 - [YouTube Channel (@BRLikhon)](https://www.youtube.com/@BRLikhon)
-- **Business Contacts:** [contact@brlikhon.engineer](mailto:contact@brlikhon.engineer) | [br.likhon@gmail.com](mailto:br.likhon@gmail.com) | [WhatsApp Direct (+880 1606549236)](https://wa.me/8801606549236)
+- **Business Contacts:** [contact@brlikhon.tech](mailto:contact@brlikhon.tech) | [br.likhon@gmail.com](mailto:br.likhon@gmail.com) | [WhatsApp Direct (+880 1606549236)](https://wa.me/8801606549236)
 
 ## Enterprise Platforms & Commercial AI Products
 
-Note: Public documentation describes product features, governance capabilities, and business outcomes only. `Ask Prothom Alo`, `UPSTRA OMS`, and `Upstra Interpreter` are proprietary enterprise platforms architected and delivered at [Upstra Communications Limited](https://upstra.com). Live executive walkthroughs for independent commercial platforms and custom enterprise AI or multi-cloud engagements can be scheduled via [cal.com/brlikhon.engineer/discovery](https://cal.com/brlikhon.engineer/discovery).
+Note: Public documentation describes product features, governance capabilities, and business outcomes only. `Ask Prothom Alo`, `UPSTRA OMS`, and `Upstra Interpreter` are proprietary enterprise platforms architected and delivered at [Upstra Communications Limited](https://upstra.com). Live executive walkthroughs for independent commercial platforms and custom enterprise AI or multi-cloud engagements can be scheduled via [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.tech/discovery).
 
 - **Ask Prothom Alo — Delivered at [Upstra Communications Limited](https://upstra.com) (Enterprise Multimodal AI News & Search Platform):** Serving Bangladesh's largest news media organization with bilingual (Bangla/English) conversational news discovery, 99.995% archive coverage, 15-minute live breaking-news freshness, sub-300ms streaming responses, multimodal video Q&A, verified citations, claim-evidence validation, and retraction compliance.
 - **UPSTRA OMS — Proprietary Product of [Upstra Communications Limited](https://upstra.com) (Autonomous Multi-Agent AI Workforce, Business Telephony & Omnichannel Platform):** Multi-tenant enterprise workforce deploying autonomous AI employees across inbound/outbound phone lines, live voice/video meetings, and 11+ messaging channels; automates reception, lead qualification, booking, order/delivery tracking, catalog/inventory inquiries, invoicing, outbound campaigns, and human handoffs with live whisper coaching, native Bangla & multilingual fluency, RBAC, approval-gated actions, and full audit trails.
