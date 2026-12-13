@@ -29,6 +29,14 @@
 <h1 align="center">MD BAZLUR RAHMAN LIKHON — Senior Cloud &amp; AI Engineer</h1>
 
 <p align="center">
+  <a href="https://brlikhon.tech/">MD BAZLUR RAHMAN LIKHON’s official portfolio</a> ·
+  <a href="https://brlikhon.tech/ai-consultant-for-enterprise.html">Enterprise AI engineering</a> ·
+  <a href="https://brlikhon.tech/cloud-architect-for-hire.html">Cloud engineering</a> ·
+  <a href="https://brlikhon.tech/forward-deployed-ai-engineer.html">Forward deployed AI engineering</a>
+</p>
+
+
+<p align="center">
   <b>Head of AI Engineering &amp; Gemini Enterprise Agent Engineer</b> at <a href="https://upstra.com"><b>Upstra Communications Limited</b></a> <em>(Google Cloud Premier Partner)</em> &nbsp;·&nbsp; <b>@brlikhon</b><br/>
   <sub>9x Google Cloud Certified · 6x Microsoft Azure Certified (AZ-400 Expert) · 3x Oracle Cloud Certified · 325+ Verified Credentials · Delivering Production AI Globally Across US, UK, EU, APAC &amp; Middle East</sub>
 </p>
