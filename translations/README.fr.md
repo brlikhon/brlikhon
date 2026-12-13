@@ -20,7 +20,7 @@
 <h1 align="center">Md Bazlur Rahman Likhon — Ingénieur IA &amp; Senior Cloud · AI Engineer · Senior AI Engineer · Enterprise Agent Engineer · Senior Cloud and AI Engineer</h1>
 
 <p align="center">
-  <a href="https://cal.com/brlikhon.tech/discovery"><img src="https://img.shields.io/badge/Demander_une_D%C3%A9mo_Entreprise-Cal.com-111827?style=for-the-badge&logo=calendly&logoColor=38BDF8" alt="Demander une démonstration produit en direct ou réserver un appel avec Md Bazlur Rahman Likhon" /></a>
+  <a href="https://cal.com/brlikhon.engineer/discovery"><img src="https://img.shields.io/badge/Demander_une_D%C3%A9mo_Entreprise-Cal.com-111827?style=for-the-badge&logo=calendly&logoColor=38BDF8" alt="Demander une démonstration produit en direct ou réserver un appel avec Md Bazlur Rahman Likhon" /></a>
   <a href="https://www.linkedin.com/in/bazlur-rahman-likhon/"><img src="https://img.shields.io/badge/LinkedIn-1.5K%2B_Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Profil LinkedIn de Md Bazlur Rahman Likhon" /></a>
   <a href="https://medium.com/@br.likhon"><img src="https://img.shields.io/badge/Medium-Articles_IA-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Articles d'ingénierie IA sur Medium" /></a>
   <a href="https://wa.me/8801606549236"><img src="https://img.shields.io/badge/WhatsApp-Direct-059669?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Contacter sur WhatsApp" /></a>
@@ -43,7 +43,7 @@ Domaines d'excellence : **Gemini Enterprise (`Google Agentspace`), Vertex AI Age
 ## Produits d'IA d'Entreprise en Production (Démonstration en Direct sur Demande)
 
 > **🏢 Solutions Commerciales en Production :** Les plateformes ci-dessous sont des **produits d'entreprise actifs déployés dans les secteurs des médias, de la santé, des télécommunications, de la banque, du commerce et de la sécurité**. Afin de protéger la propriété intellectuelle et la confidentialité des clients, **seules les fonctionnalités métier, les garanties de gouvernance et les résultats opérationnels sont présentés publiquement**.  
-> 👉 **Évaluez ces solutions pour votre organisation :** **[📅 Planifier une Démo Exécutive](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 Demander une Présentation](mailto:bazlikhon@gmail.com?subject=Demande%20de%20D%C3%A9mo%20Produit%20IA%20Entreprise)**
+> 👉 **Évaluez ces solutions pour votre organisation :** **[📅 Planifier une Démo Exécutive](https://cal.com/brlikhon.engineer/discovery)** &nbsp;|&nbsp; **[📧 Demander une Présentation](mailto:bazlikhon@gmail.com?subject=Demande%20de%20D%C3%A9mo%20Produit%20IA%20Entreprise)**
 
 ### 1. 📰 Ask Prothom Alo — Plateforme Multimodale d'IA Éditoriale & Recherche en Temps Réel
 - **Déploiement Entreprise :** Au service du plus grand groupe de presse du Bangladesh.
@@ -58,7 +58,7 @@ Domaines d'excellence : **Gemini Enterprise (`Google Agentspace`), Vertex AI Age
 ### 3. 🏥 MedOps CareLoop (HMS) — Santé des Populations en Boucle Fermée & Gestion Hospitalière
 - **Produit Clinique Multi-Hôpitaux :** Élimine la perte de suivi des patients entre un dépistage diagnostique anormal et la prise en charge médicale définitive.
 - **Fonctionnalités Clés :** Détection automatique des résultats anormaux, attribution clinique responsable avec **suivi des SLA en temps réel**, parcours de soins structuré en **7 étapes**, validation de la compréhension du patient, transferts spécialisés bilatéraux, clôture de dossier validée par **5 portes de preuves**, aide à la rédaction clinique sous supervision médicale obligatoire, **vérification automatisée des contre-indications médicamenteuses** (fonction rénale, allergies, doublons thérapeutiques, grossesse), isolation stricte entre établissements et journal d'audit clinique immuable.
-- **[📅 Demander une Démo Entreprise →](https://cal.com/brlikhon.tech/discovery)**
+- **[📅 Demander une Démo Entreprise →](https://cal.com/brlikhon.engineer/discovery)**
 
 ### 4. 📞 Upstra Interpreter — Plateforme d'Interprétation Téléphonique Bidirectionnelle d'Entreprise
 - **Produit Entreprise Auto-Hébergé (Self-Hosted) :** Solution professionnelle d'interprétation vocale en temps réel pour appels téléphoniques d'entreprise.
@@ -67,7 +67,7 @@ Domaines d'excellence : **Gemini Enterprise (`Google Agentspace`), Vertex AI Age
 
 ### 5. 🌐 Plateforme de Traduction Vocale en Direct (Live Voice Translation)
 - **Fonctionnalités Clés :** Traduction vocale bidirectionnelle en temps réel dans **plus de 50 langues internationales** avec une latence inférieure à **300 ms**, accessible sur navigateur web et numéros de téléphone mobile pour des communications internationales à très grande échelle.
-- **[📅 Demander une Démo Entreprise →](https://cal.com/brlikhon.tech/discovery)**
+- **[📅 Demander une Démo Entreprise →](https://cal.com/brlikhon.engineer/discovery)**
 
 ### 6. 🌱 CropMind, 🧠 Recherche Entreprise RAG, 🎙️ Centre de Contact Vocal & 🏦 Suite Biométrique e-KYC
 - **CropMind :** **Top 10 sur 192 660 participants** lors de la Grande Finale APAC 2026 de la *Google Cloud Gen AI Academy* (diagnostic visuel des cultures, prévisions météorologiques de rendement et conseil multilingue).
@@ -98,7 +98,7 @@ Domaines d'excellence : **Gemini Enterprise (`Google Agentspace`), Vertex AI Age
 
 ## Contact & Demande de Démonstration Produit
 
-- 📅 **Réserver une Démo Produit ou Consultation (30 min) :** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.tech/discovery)
+- 📅 **Réserver une Démo Produit ou Consultation (30 min) :** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.engineer/discovery)
 - 📧 **E-mails Professionnels :** [bazlikhon@gmail.com](mailto:bazlikhon@gmail.com) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
 - 💬 **WhatsApp / Téléphone Direct :** [+880 1606-549236](https://wa.me/8801606549236)
 - 💼 **LinkedIn :** [linkedin.com/in/bazlur-rahman-likhon](https://www.linkedin.com/in/bazlur-rahman-likhon/) · 🌐 **Site Web :** [brlikhon.tech](https://brlikhon.tech)

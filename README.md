@@ -23,10 +23,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Md Bazlur Rahman Likhon (@brlikhon) — AI Engineer, Senior AI Engineer, Enterprise Agent Engineer, and Senior Cloud and AI Engineer" src="./assets/hero-dark.svg" width="100%" />
+  <img alt="MD BAZLUR RAHMAN LIKHON (@brlikhon), Senior Cloud and AI Engineer" src="./assets/hero-dark.svg" width="100%" />
 </picture>
 
-<h1 align="center">Md Bazlur Rahman Likhon — AI Engineer · Senior AI Engineer · Enterprise Agent Engineer · Senior Cloud and AI Engineer</h1>
+<h1 align="center">MD BAZLUR RAHMAN LIKHON — Senior Cloud &amp; AI Engineer</h1>
 
 <p align="center">
   <b>Head of AI Engineering &amp; Gemini Enterprise Agent Engineer</b> at <a href="https://upstra.com"><b>Upstra Communications Limited</b></a> <em>(Google Cloud Premier Partner)</em> &nbsp;·&nbsp; <b>@brlikhon</b><br/>
@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <a href="https://cal.com/brlikhon.tech/discovery"><img src="https://img.shields.io/badge/Request_Enterprise_Demo_%2F_Call-Cal.com-111827?style=for-the-badge&logo=calendly&logoColor=38BDF8" alt="Book a Discovery Call with Md Bazlur Rahman Likhon — Senior Cloud and AI Engineer" /></a>
+  <a href="https://cal.com/brlikhon.engineer/discovery"><img src="https://img.shields.io/badge/Request_Enterprise_Demo_%2F_Call-Cal.com-111827?style=for-the-badge&logo=calendly&logoColor=38BDF8" alt="Book a Discovery Call with Md Bazlur Rahman Likhon — Senior Cloud and AI Engineer" /></a>
   <a href="https://www.linkedin.com/in/bazlur-rahman-likhon/"><img src="https://img.shields.io/badge/LinkedIn-1.5K%2B_Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Md Bazlur Rahman Likhon on LinkedIn" /></a>
   <a href="https://medium.com/@br.likhon"><img src="https://img.shields.io/badge/Medium-Engineering_Articles-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Read AI Engineering Articles by Md Bazlur Rahman Likhon on Medium" /></a>
   <a href="https://wa.me/8801606549236"><img src="https://img.shields.io/badge/WhatsApp-Direct_Chat-059669?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Message Md Bazlur Rahman Likhon on WhatsApp" /></a>
@@ -92,7 +92,7 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
 ## Enterprise-Serving AI Products & Flagship Portfolio
 
 > **🏢 Enterprise Production Systems & Commercial AI Portfolio:** The flagship platforms showcased below are **production enterprise systems** actively serving organizations across news media, healthcare, telecommunications, banking, retail, corporate security, and agriculture. To protect client confidentiality and proprietary intellectual property, **only product capabilities, security/governance standards, and business outcomes are listed publicly** *(proprietary platforms delivered at **[Upstra Communications Limited](https://upstra.com)** are attributed directly to Upstra)*.  
-> 👉 **Custom Enterprise AI Architecture & Independent Product Inquiries:** **[📅 Book an Executive Consultation](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 Contact via Email](mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Architecture%20Inquiry)**
+> 👉 **Custom Enterprise AI Architecture & Independent Product Inquiries:** **[📅 Book an Executive Consultation](https://cal.com/brlikhon.engineer/discovery)** &nbsp;|&nbsp; **[📧 Contact via Email](mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Architecture%20Inquiry)**
 
 <table>
   <tr>
@@ -129,7 +129,7 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
         <li>Automated abnormal result flagging, accountable clinical ownership with <strong>real-time SLA tracking</strong>, a <strong>7-stage care coordination workflow</strong>, verified patient comprehension, bilateral specialist referral handoffs, and <strong>5-gate evidence-backed case closure</strong>.</li>
         <li>AI-assisted clinical/patient communications with mandatory physician oversight, automated <strong>prescription contraindication safety checks</strong> (renal function, allergies, duplicate therapy, pregnancy), strict hospital tenant isolation, and immutable clinical audit logs.</li>
       </ul>
-      <p><a href="https://cal.com/brlikhon.tech/discovery"><b>📅 Request Enterprise Live Demo →</b></a></p>
+      <p><a href="https://cal.com/brlikhon.engineer/discovery"><b>📅 Request Enterprise Live Demo →</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>📞 Upstra Interpreter — Enterprise Bidirectional Telephone Interpretation</h3>
@@ -153,7 +153,7 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
         <li>Accessible seamlessly over both <strong>web browsers and standard mobile/phone numbers</strong> with <strong>sub-300ms glass-to-glass latency</strong>.</li>
         <li>Engineered for high-concurrency enterprise communications, multinational customer operations, and cross-border executive collaboration.</li>
       </ul>
-      <p><a href="https://cal.com/brlikhon.tech/discovery"><b>📅 Request Enterprise Live Demo →</b></a></p>
+      <p><a href="https://cal.com/brlikhon.engineer/discovery"><b>📅 Request Enterprise Live Demo →</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>📊 Conversational Analytics — Natural-Language Enterprise BI Platform</h3>
@@ -164,7 +164,7 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
         <li>Delivers instant AI-generated executive insights, interactive visual charts, and intelligent contextual follow-up recommendations in real time.</li>
         <li>Enforces strict role-based data governance, secure session boundaries, and complete enterprise query audit logging.</li>
       </ul>
-      <p><a href="https://cal.com/brlikhon.tech/discovery"><b>📅 Request Enterprise Live Demo →</b></a></p>
+      <p><a href="https://cal.com/brlikhon.engineer/discovery"><b>📅 Request Enterprise Live Demo →</b></a></p>
     </td>
   </tr>
   <tr>
@@ -176,7 +176,7 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
         <li>Recognized as the <strong>only Bangladeshi finalist</strong> in the official Asia-Pacific Top 10 presented live to Google Cloud &amp; Hack2skill judges.</li>
         <li>Delivers real-time visual crop disease identification, localized weather-aware yield forecasting, market intelligence, and multilingual APAC agronomic advisory at regional scale.</li>
       </ul>
-      <p><a href="https://medium.com/@br.likhon/building-cropmind-a-multi-agent-ai-system-for-smallholder-farmers-in-apac-22465654a0e5"><b>📖 Read Engineering Case Study →</b></a> &nbsp;·&nbsp; <a href="https://cal.com/brlikhon.tech/discovery"><b>📅 Request Live Walkthrough →</b></a></p>
+      <p><a href="https://medium.com/@br.likhon/building-cropmind-a-multi-agent-ai-system-for-smallholder-farmers-in-apac-22465654a0e5"><b>📖 Read Engineering Case Study →</b></a> &nbsp;·&nbsp; <a href="https://cal.com/brlikhon.engineer/discovery"><b>📅 Request Live Walkthrough →</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🧠 Enterprise Multi-Tenant Knowledge &amp; Grounded Search Platform</h3>
@@ -186,7 +186,7 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
         <li>Unified natural-language enterprise search and Q&amp;A across <strong>50,000+ organizational policies, contracts, and technical records</strong> with sub-second response SLAs.</li>
         <li>Enforces strict department/tenant access boundaries, inline document source citations, Responsible AI guardrails, and full query auditability.</li>
       </ul>
-      <p><a href="https://cal.com/brlikhon.tech/discovery"><b>📅 Request Enterprise Live Demo →</b></a></p>
+      <p><a href="https://cal.com/brlikhon.engineer/discovery"><b>📅 Request Enterprise Live Demo →</b></a></p>
     </td>
   </tr>
   <tr>
@@ -198,7 +198,7 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
         <li>24/7 automated inbound and outbound phone customer service with natural <strong>Bangla-first and multilingual</strong> conversational fluency.</li>
         <li>Supports instant caller interruption handling, intelligent inquiry routing, automated CRM/business action execution, and enterprise governance—reducing tier-1/2 call center costs by up to <strong>60%</strong>.</li>
       </ul>
-      <p><a href="https://cal.com/brlikhon.tech/discovery"><b>📅 Request Enterprise Live Demo →</b></a></p>
+      <p><a href="https://cal.com/brlikhon.engineer/discovery"><b>📅 Request Enterprise Live Demo →</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🏦 Banking e-KYC, FaceTrack AI &amp; Sovereign Document Suite</h3>
@@ -208,7 +208,7 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
         <li><strong>Banking KYC Face Match:</strong> Multi-tenant digital onboarding with role-based governance, partner billing/usage controls, revocation flows, and tamper-evident audit logs.</li>
         <li><strong>FaceTrack AI &amp; Document Suite:</strong> 20-year age-invariant attendance with liveness anti-spoofing, bilingual <strong>Bangladesh NID e-KYC</strong> (10 fields), <strong>Mushok 6.3 VAT Engine</strong> (23 fields), and clinical prescription extraction.</li>
       </ul>
-      <p><a href="https://cal.com/brlikhon.tech/discovery"><b>📅 Request Enterprise Live Demo →</b></a></p>
+      <p><a href="https://cal.com/brlikhon.engineer/discovery"><b>📅 Request Enterprise Live Demo →</b></a></p>
     </td>
   </tr>
   <tr>
@@ -220,7 +220,7 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
         <li>Enables farmers and field officers to receive instant agronomic guidance in native <strong>Bangla voice and text</strong> alongside crop photo diagnostics.</li>
         <li>Engineered for high-volume national affordability, reducing operational AI inference expenditure by <strong>66–83%</strong> while preserving advisory accuracy.</li>
       </ul>
-      <p><a href="https://cal.com/brlikhon.tech/discovery"><b>📅 Request Enterprise Live Demo →</b></a></p>
+      <p><a href="https://cal.com/brlikhon.engineer/discovery"><b>📅 Request Enterprise Live Demo →</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🛡️ Explainable Network Intrusion Detection &amp; Cyber Forensics</h3>
@@ -245,16 +245,16 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
 
 | Product / Platform | Enterprise Features & Business Value | Availability |
 | :--- | :--- | :--- |
-| **GuardZone — AI Guard Monitoring** | Automates multi-location security guard attendance, designated zone presence verification, prolonged-absence detection, real-time incident alerts, and accountability audit logs | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
-| **WorkStation Monitoring** | Real-time workplace occupancy, activity, work-status, posture, and productivity KPIs with live operational dashboards and continuous event-based audit trails | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
-| **LunchGate — Cafeteria Access AI** | Facial-recognition corporate meal verification with real-time shift eligibility validation, duplicate meal prevention, policy violation alerts, and full transaction audit logs | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
-| **FaceTrack AI — Attendance Suite** | Production facial check-in/check-out featuring 20-year age-invariant tolerance, anti-spoofing liveness detection, multi-camera IP support, RBAC admin portal, and 28+ REST APIs | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
-| **Dense Crowd Head Counter** | Automated unique-individual crowd counting for corridors and venues with downloadable annotated video verification, detailed CSV analytics, and resilient cloud availability | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
-| **DeepGuard AI — Deepfake Detection** | Synthetic media and manipulated facial imagery verification achieving **96%+ detection accuracy** with visual authenticity reporting for media and KYC teams | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
-| **Professional Fingerprint Platform** | Browser-based live biometric capture, automated fingerprint quality scoring (`0–100`), enrollment/verification portals, encrypted compliance safeguards, and SSL-hardened cloud hosting | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
-| **Face Similarity AI — Cloud** | High-security 1:1 and 1:N identity comparison portal with drag-and-drop verification UI, strict server-side credential isolation, and rapid enterprise Linux deployment | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
+| **GuardZone — AI Guard Monitoring** | Automates multi-location security guard attendance, designated zone presence verification, prolonged-absence detection, real-time incident alerts, and accountability audit logs | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
+| **WorkStation Monitoring** | Real-time workplace occupancy, activity, work-status, posture, and productivity KPIs with live operational dashboards and continuous event-based audit trails | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
+| **LunchGate — Cafeteria Access AI** | Facial-recognition corporate meal verification with real-time shift eligibility validation, duplicate meal prevention, policy violation alerts, and full transaction audit logs | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
+| **FaceTrack AI — Attendance Suite** | Production facial check-in/check-out featuring 20-year age-invariant tolerance, anti-spoofing liveness detection, multi-camera IP support, RBAC admin portal, and 28+ REST APIs | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
+| **Dense Crowd Head Counter** | Automated unique-individual crowd counting for corridors and venues with downloadable annotated video verification, detailed CSV analytics, and resilient cloud availability | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
+| **DeepGuard AI — Deepfake Detection** | Synthetic media and manipulated facial imagery verification achieving **96%+ detection accuracy** with visual authenticity reporting for media and KYC teams | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
+| **Professional Fingerprint Platform** | Browser-based live biometric capture, automated fingerprint quality scoring (`0–100`), enrollment/verification portals, encrypted compliance safeguards, and SSL-hardened cloud hosting | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
+| **Face Similarity AI — Cloud** | High-security 1:1 and 1:N identity comparison portal with drag-and-drop verification UI, strict server-side credential isolation, and rapid enterprise Linux deployment | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
 | **InsureCow — Livestock Biometric AI** | Automated cattle muzzle biometric identification protecting livestock insurance underwriting; serverless cloud modernization delivered **70% infrastructure cost savings** | 🏢 Production Deployment |
-| **Industrial QC Defect Vision** | Automated manufacturing line visual quality inspection identifying product defects in real time at **99.87% accuracy** | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
+| **Industrial QC Defect Vision** | Automated manufacturing line visual quality inspection identifying product defects in real time at **99.87% accuracy** | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
 | **Edge AI Field Vision Suite** | Offline-capable mobile vision diagnostics delivering **5x faster on-device response** for low-connectivity field operations | 🏢 Enterprise Capability |
 
 </details>
@@ -265,14 +265,14 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
 
 | Product / Platform | Enterprise Features & Business Value | Availability |
 | :--- | :--- | :--- |
-| **Conversational Analytics Platform** | Natural-language business intelligence allowing executives and non-technical teams to query enterprise databases, view interactive charts, and receive follow-up insights with strict RBAC and session audit logs | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
-| **Mushok VAT Processing Engine** | Automated extraction and tax validation of **23 structured fields** from Bangladeshi VAT invoices (*Mushok 6.3 / Chalan*), including buyer/seller metadata, line items, blur pre-screening, and multi-page PDF handling | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
-| **Medical Prescription &amp; Medicine Matcher** | Extracts structured clinical entities from handwritten and printed prescriptions with automated medicine catalog matching, batch processing, and JSON/CSV/ZIP export | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
-| **Bangladesh NID e-KYC OCR API** | Bilingual (**Bangla &amp; English**) National ID card verification service extracting **10 structured identity fields** with timestamped compliance audit responses | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
-| **Enterprise Document Processing Engine** | Drag-and-drop document digitization suite featuring automated image-quality screening, multi-image to multi-page PDF normalization, and structured line-item table extraction (**98% accuracy**) | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
-| **AI Retail Shopping Assistant** | Multilingual conversational commerce concierge delivering personalized catalog discovery and **40% customer support cost reduction** | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
-| **RAG Online Shop — Hardware Advisor** | Budget-aware, compatibility-checked PC and electronics shopping assistant delivering sub-second personalized recommendations (**80%+ relevance precision**) | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
-| **3D Generative Asset Studio Client** | Enterprise web studio and asynchronous workflow manager for Text-to-3D and Image-to-3D asset generation with real-time credit estimation and PBR material support | 🏢 Enterprise Tool · [Request Demo](https://cal.com/brlikhon.tech/discovery) |
+| **Conversational Analytics Platform** | Natural-language business intelligence allowing executives and non-technical teams to query enterprise databases, view interactive charts, and receive follow-up insights with strict RBAC and session audit logs | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
+| **Mushok VAT Processing Engine** | Automated extraction and tax validation of **23 structured fields** from Bangladeshi VAT invoices (*Mushok 6.3 / Chalan*), including buyer/seller metadata, line items, blur pre-screening, and multi-page PDF handling | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
+| **Medical Prescription &amp; Medicine Matcher** | Extracts structured clinical entities from handwritten and printed prescriptions with automated medicine catalog matching, batch processing, and JSON/CSV/ZIP export | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
+| **Bangladesh NID e-KYC OCR API** | Bilingual (**Bangla &amp; English**) National ID card verification service extracting **10 structured identity fields** with timestamped compliance audit responses | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
+| **Enterprise Document Processing Engine** | Drag-and-drop document digitization suite featuring automated image-quality screening, multi-image to multi-page PDF normalization, and structured line-item table extraction (**98% accuracy**) | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
+| **AI Retail Shopping Assistant** | Multilingual conversational commerce concierge delivering personalized catalog discovery and **40% customer support cost reduction** | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
+| **RAG Online Shop — Hardware Advisor** | Budget-aware, compatibility-checked PC and electronics shopping assistant delivering sub-second personalized recommendations (**80%+ relevance precision**) | 🏢 Enterprise Product · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
+| **3D Generative Asset Studio Client** | Enterprise web studio and asynchronous workflow manager for Text-to-3D and Image-to-3D asset generation with real-time credit estimation and PBR material support | 🏢 Enterprise Tool · [Request Demo](https://cal.com/brlikhon.engineer/discovery) |
 
 </details>
 
@@ -574,7 +574,7 @@ As an <b>Enterprise Agent Engineer</b> and <b>Senior AI Engineer</b>, Md Bazlur 
 <details>
 <summary><b>Can our organization request a live demo of MedOps CareLoop, Live Voice Translation, or Biometric/Document AI products?</b></summary>
 <br/>
-Yes. Platforms including MedOps CareLoop HMS (Closed-Loop Population Health &amp; Hospital Management), Live Voice Translation (50+ languages), Conversational Analytics BI, Enterprise Grounded Search, GuardZone, WorkStation Monitoring, LunchGate, FaceTrack AI, Banking KYC Face Match, and Sovereign Document OCR Suites are production enterprise-serving products. Executive teams can schedule a tailored live product demonstration via <a href="https://cal.com/brlikhon.tech/discovery">cal.com/brlikhon.tech/discovery</a> or <a href="mailto:bazlikhon@gmail.com?subject=Enterprise%20Product%20Demo%20Request">bazlikhon@gmail.com</a>.
+Yes. Platforms including MedOps CareLoop HMS (Closed-Loop Population Health &amp; Hospital Management), Live Voice Translation (50+ languages), Conversational Analytics BI, Enterprise Grounded Search, GuardZone, WorkStation Monitoring, LunchGate, FaceTrack AI, Banking KYC Face Match, and Sovereign Document OCR Suites are production enterprise-serving products. Executive teams can schedule a tailored live product demonstration via <a href="https://cal.com/brlikhon.engineer/discovery">cal.com/brlikhon.tech/discovery</a> or <a href="mailto:bazlikhon@gmail.com?subject=Enterprise%20Product%20Demo%20Request">bazlikhon@gmail.com</a>.
 </details>
 
 <details>
@@ -592,7 +592,7 @@ Yes. Dedicated localized editions are available directly inside this repository 
 <details>
 <summary><b>How can enterprises in the US, UK, Europe, APAC, or the Middle East engage a Senior Cloud and AI Engineer?</b></summary>
 <br/>
-Global organizations can request an enterprise product licensing/customization demo, commission fixed-scope AI and multi-cloud architecture engagements, or engage Md Bazlur Rahman Likhon as a Principal / Senior Cloud and AI Engineer across international timezones. Book directly at <a href="https://cal.com/brlikhon.tech/discovery">cal.com/brlikhon.tech/discovery</a> or email <a href="mailto:bazlikhon@gmail.com">bazlikhon@gmail.com</a> / <a href="mailto:br.likhon@gmail.com">br.likhon@gmail.com</a>.
+Global organizations can request an enterprise product licensing/customization demo, commission fixed-scope AI and multi-cloud architecture engagements, or engage Md Bazlur Rahman Likhon as a Principal / Senior Cloud and AI Engineer across international timezones. Book directly at <a href="https://cal.com/brlikhon.engineer/discovery">cal.com/brlikhon.tech/discovery</a> or email <a href="mailto:bazlikhon@gmail.com">bazlikhon@gmail.com</a> / <a href="mailto:br.likhon@gmail.com">br.likhon@gmail.com</a>.
 </details>
 
 ---
@@ -610,7 +610,7 @@ Global organizations can request an enterprise product licensing/customization d
       <p><strong>AI Engineer · Senior AI Engineer · Enterprise Agent Engineer · Senior Cloud and AI Engineer · Head of AI Engineering</strong><br/>
       <a href="https://upstra.com">Upstra Communications Limited</a> <em>(Google Cloud Premier Partner)</em> · Dhaka, Bangladesh · Serving US, UK, EU, APAC &amp; Middle East</p>
       <p>
-        📅 <strong>Live Demo &amp; Discovery Call:</strong> <a href="https://cal.com/brlikhon.tech/discovery">cal.com/brlikhon.tech/discovery</a><br/>
+        📅 <strong>Live Demo &amp; Discovery Call:</strong> <a href="https://cal.com/brlikhon.engineer/discovery">cal.com/brlikhon.tech/discovery</a><br/>
         📧 <strong>Direct Emails:</strong> <a href="mailto:bazlikhon@gmail.com">bazlikhon@gmail.com</a> &nbsp;·&nbsp; <a href="mailto:br.likhon@gmail.com">br.likhon@gmail.com</a><br/>
         💬 <strong>WhatsApp / Direct Phone:</strong> <a href="https://wa.me/8801606549236">+880 1606-549236</a><br/>
         💼 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/bazlur-rahman-likhon/">linkedin.com/in/bazlur-rahman-likhon</a> &nbsp;·&nbsp;

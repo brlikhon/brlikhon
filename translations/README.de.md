@@ -20,7 +20,7 @@
 <h1 align="center">Md Bazlur Rahman Likhon — KI-Ingenieur · AI Engineer · Senior AI Engineer · Enterprise Agent Engineer · Senior Cloud and AI Engineer</h1>
 
 <p align="center">
-  <a href="https://cal.com/brlikhon.tech/discovery"><img src="https://img.shields.io/badge/Enterprise_Live--Demo_Anfragen-Cal.com-111827?style=for-the-badge&logo=calendly&logoColor=38BDF8" alt="Enterprise-Produktdemo oder Beratungsgespräch mit Md Bazlur Rahman Likhon buchen" /></a>
+  <a href="https://cal.com/brlikhon.engineer/discovery"><img src="https://img.shields.io/badge/Enterprise_Live--Demo_Anfragen-Cal.com-111827?style=for-the-badge&logo=calendly&logoColor=38BDF8" alt="Enterprise-Produktdemo oder Beratungsgespräch mit Md Bazlur Rahman Likhon buchen" /></a>
   <a href="https://www.linkedin.com/in/bazlur-rahman-likhon/"><img src="https://img.shields.io/badge/LinkedIn-1.5K%2B_Netzwerk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn-Profil von Md Bazlur Rahman Likhon" /></a>
   <a href="https://medium.com/@br.likhon"><img src="https://img.shields.io/badge/Medium-Engineering_Artikel-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Fachartikel auf Medium lesen" /></a>
   <a href="https://wa.me/8801606549236"><img src="https://img.shields.io/badge/WhatsApp-Direktkontakt-059669?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Direktkontakt per WhatsApp" /></a>
@@ -43,7 +43,7 @@ Kernschwerpunkte: **Gemini Enterprise (`Google Agentspace`), Vertex AI Agent Bui
 ## Produktive Enterprise-KI-Lösungen (Live-Demo für Unternehmen verfügbar)
 
 > **🏢 Kommerzielle Enterprise-Produkte im Live-Einsatz:** Die nachfolgenden Plattformen sind **produktive Unternehmenslösungen, die aktiv Kunden in den Bereichen Medien, Gesundheitswesen, Telekommunikation, Bankwesen, Handel und Unternehmenssicherheit bedienen**. Zum Schutz des geistigen Eigentums und der Vertraulichkeit unserer Unternehmenskunden werden öffentlich ausschließlich **Leistungsmerkmale, Sicherheits-/Governance-Garantien und Geschäftsergebnisse** dargestellt.  
-> 👉 **Live-Präsentation für Ihr Unternehmen anfordern:** **[📅 Executive Live-Demo buchen](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 Produktvorstellung per E-Mail anfragen](mailto:bazlikhon@gmail.com?subject=Anfrage%20Enterprise%20KI-Live-Demo)**
+> 👉 **Live-Präsentation für Ihr Unternehmen anfordern:** **[📅 Executive Live-Demo buchen](https://cal.com/brlikhon.engineer/discovery)** &nbsp;|&nbsp; **[📧 Produktvorstellung per E-Mail anfragen](mailto:bazlikhon@gmail.com?subject=Anfrage%20Enterprise%20KI-Live-Demo)**
 
 ### 1. 📰 Ask Prothom Alo — Multimodale Enterprise-Nachrichten-KI & Echtzeit-Suchplattform
 - **Produktivbetrieb:** Im Einsatz beim größten Nachrichten- und Medienunternehmen Bangladeschs.
@@ -58,7 +58,7 @@ Kernschwerpunkte: **Gemini Enterprise (`Google Agentspace`), Vertex AI Agent Bui
 ### 3. 🏥 MedOps CareLoop (HMS) — Geschlossenes Versorgungsmanagement & Mandantenfähige Krankenhausplattform
 - **Klinisches Enterprise-Produkt:** Verhindert zuverlässig Behandlungsabbrüche zwischen auffälligen diagnostischen Befunden und der abschließenden medizinischen Versorgung.
 - **Zentrale Leistungsmerkmale:** Automatische Erkennung auffälliger Labor-/Diagnostikwerte, verbindliche klinische Zuständigkeit mit **Echtzeit-SLA-Überwachung**, strukturierter **7-stufiger Behandlungspfad**, verifiziertes Patientenverständnis, bilaterale Facharztüberweisungen, **5-stufiger evidenzbasierter Fallabschluss**, KI-gestützte Arzt-/Patientenkommunikation unter zwingender ärztlicher Aufsicht, **automatisierte Arzneimittel-Kontraindikationsprüfung** (Nierenfunktion, Allergien, Doppelmedikation, Schwangerschaft), strikte Mandantentrennung zwischen Kliniken und unveränderlicher klinischer Audit-Trail.
-- **[📅 Enterprise Live-Demo anfordern →](https://cal.com/brlikhon.tech/discovery)**
+- **[📅 Enterprise Live-Demo anfordern →](https://cal.com/brlikhon.engineer/discovery)**
 
 ### 4. 📞 Upstra Interpreter — Bidirektionale Enterprise-Telefon-Dolmetscherplattform
 - **Self-Hosted Enterprise-Telefonieprodukt:** Produktive Lösung für natürliche, bidirektionale Echtzeit-Sprachübersetzung während laufender Telefongespräche zwischen Kunden und Mitarbeitenden.
@@ -67,7 +67,7 @@ Kernschwerpunkte: **Gemini Enterprise (`Google Agentspace`), Vertex AI Agent Bui
 
 ### 5. 🌐 Live Voice Translation Platform — Globale Echtzeit-Sprachübersetzung
 - **Zentrale Leistungsmerkmale:** Weltweit verteilte, bidirektionale Echtzeit-Sprach-zu-Sprach-Übersetzung in **über 50 Sprachen** mit **unter 300 ms Latenz** über Webbrowser und reguläre Mobilfunk-/Telefonnummern — ausgelegt für höchste Gleichzeitigkeit im internationalen Geschäftsverkehr.
-- **[📅 Enterprise Live-Demo anfordern →](https://cal.com/brlikhon.tech/discovery)**
+- **[📅 Enterprise Live-Demo anfordern →](https://cal.com/brlikhon.engineer/discovery)**
 
 ### 6. 🌱 CropMind, 🧠 Enterprise-Wissensplattform, 🎙️ Sprach-KI-Contact-Center & 🏦 Biometrie-/Dokumenten-Suite
 - **CropMind:** **Top 10 von 192.660 Teilnehmenden** beim *Google Cloud Gen AI Academy APAC 2026 Grand Finale* (visuelle Pflanzenkrankheitserkennung, wetterbasierte Ertragsprognose und mehrsprachige Agrarberatung).
@@ -98,7 +98,7 @@ Kernschwerpunkte: **Gemini Enterprise (`Google Agentspace`), Vertex AI Agent Bui
 
 ## Kontakt & Enterprise Live-Demo Vereinbaren
 
-- 📅 **Produkt-Live-Demo oder 30-Minuten-Beratung buchen:** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.tech/discovery)
+- 📅 **Produkt-Live-Demo oder 30-Minuten-Beratung buchen:** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.engineer/discovery)
 - 📧 **Geschäftliche E-Mail:** [bazlikhon@gmail.com](mailto:bazlikhon@gmail.com) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
 - 💬 **WhatsApp / Direkttelefon:** [+880 1606-549236](https://wa.me/8801606549236)
 - 💼 **LinkedIn:** [linkedin.com/in/bazlur-rahman-likhon](https://www.linkedin.com/in/bazlur-rahman-likhon/) · 🌐 **Web:** [brlikhon.tech](https://brlikhon.tech) · *Sprachen: Englisch (C2), Bengalisch (Muttersprache), Deutsch (A2)*

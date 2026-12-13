@@ -454,5 +454,5 @@
 ---
 
 <div align="center">
-  <p><a href="./README.md"><b>⬅ Return to Main Executive Portfolio (README.md)</b></a> &nbsp;·&nbsp; <a href="https://cal.com/brlikhon.tech/discovery"><b>📅 Book an Enterprise Discovery Call</b></a></p>
+  <p><a href="./README.md"><b>⬅ Return to Main Executive Portfolio (README.md)</b></a> &nbsp;·&nbsp; <a href="https://cal.com/brlikhon.engineer/discovery"><b>📅 Book an Enterprise Discovery Call</b></a></p>
 </div>

@@ -8,7 +8,7 @@
 
 **Principal Lead:** [Md Bazlur Rahman Likhon](https://github.com/brlikhon) (`@brlikhon`) — **AI Engineer · Senior AI Engineer · Enterprise Agent Engineer · Senior Cloud and AI Engineer · Head of AI Engineering** at **[Upstra Communications Limited](https://upstra.com)** *(Google Cloud Premier Partner)*
 
-> **Commercial Intellectual Property Notice:** To safeguard client confidentiality and proprietary product IP across commercial enterprise deployments, internal system mechanics are never disclosed publicly. Technical architecture reviews are conducted exclusively under executive engagement during scheduled **[Enterprise Product Demos](https://cal.com/brlikhon.tech/discovery)**.
+> **Commercial Intellectual Property Notice:** To safeguard client confidentiality and proprietary product IP across commercial enterprise deployments, internal system mechanics are never disclosed publicly. Technical architecture reviews are conducted exclusively under executive engagement during scheduled **[Enterprise Product Demos](https://cal.com/brlikhon.engineer/discovery)**.
 
 ---
 
@@ -41,7 +41,7 @@ All commercial AI platforms delivered across media, healthcare, telecommunicatio
 
 ## 4. Schedule an Executive Product Demo or Security Review
 
-- **📅 Live Demo & Architecture Consultation:** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.tech/discovery)
+- **📅 Live Demo & Architecture Consultation:** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.engineer/discovery)
 - **📧 Enterprise Inquiries:** [bazlikhon@gmail.com](mailto:bazlikhon@gmail.com) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
 - **📜 325+ Verified Certifications Registry:** [CERTIFICATIONS.md](./CERTIFICATIONS.md)
 - **⬅ Return to Main Portfolio:** [README.md](./README.md)

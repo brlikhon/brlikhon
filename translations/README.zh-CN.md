@@ -20,7 +20,7 @@
 <h1 align="center">Md Bazlur Rahman Likhon — 企业级 AI 与云架构负责人 · AI Engineer · Senior AI Engineer · Enterprise Agent Engineer · Senior Cloud and AI Engineer</h1>
 
 <p align="center">
-  <a href="https://cal.com/brlikhon.tech/discovery"><img src="https://img.shields.io/badge/预约企业级产品演示-Cal.com-111827?style=for-the-badge&logo=calendly&logoColor=38BDF8" alt="预约企业级 AI 产品实时演示或架构咨询" /></a>
+  <a href="https://cal.com/brlikhon.engineer/discovery"><img src="https://img.shields.io/badge/预约企业级产品演示-Cal.com-111827?style=for-the-badge&logo=calendly&logoColor=38BDF8" alt="预约企业级 AI 产品实时演示或架构咨询" /></a>
   <a href="https://www.linkedin.com/in/bazlur-rahman-likhon/"><img src="https://img.shields.io/badge/LinkedIn-1.5K%2B_专业人脉-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="在 LinkedIn 上联系 Md Bazlur Rahman Likhon" /></a>
   <a href="https://medium.com/@br.likhon"><img src="https://img.shields.io/badge/Medium-技术专栏-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="在 Medium 阅读 AI 工程技术文章" /></a>
   <a href="https://wa.me/8801606549236"><img src="https://img.shields.io/badge/WhatsApp-在线沟通-059669?style=for-the-badge&logo=whatsapp&logoColor=white" alt="通过 WhatsApp 联系" /></a>
@@ -43,7 +43,7 @@
 ## 在服企业级商业 AI 产品矩阵（支持预约实时产品演示 Live Demo）
 
 > **🏢 面向企业生产环境的商业化产品：** 以下展示的系统均为**正在服务新闻传媒、医疗健康、电信通信、商业银行、零售电商与企业安防客户的成熟商业产品**。为严格保护客户商业机密与产品知识产权，公开资料仅展示**核心产品功能、安全治理标准与商业价值**。  
-> 👉 **为您的机构预约专属产品演示：** **[📅 在线预约高管级实时演示](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 发送商务演示申请邮件](mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Product%20Live%20Demo%20Request)**
+> 👉 **为您的机构预约专属产品演示：** **[📅 在线预约高管级实时演示](https://cal.com/brlikhon.engineer/discovery)** &nbsp;|&nbsp; **[📧 发送商务演示申请邮件](mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Product%20Live%20Demo%20Request)**
 
 ### 1. 📰 Ask Prothom Alo — 企业级多模态 AI 新闻助手与实时检索平台
 - **企业服务规模：** 服务孟加拉国规模最大的新闻媒体集团。
@@ -58,7 +58,7 @@
 ### 3. 🏥 MedOps CareLoop (HMS) — 闭环人群健康管理与多租户智慧医院平台
 - **医疗健康商业化产品：** 彻底消除患者从“异常诊断筛查结果”到“最终确诊治疗”之间的随访流失风险。
 - **核心产品功能：** 异常检验结果自动预警、具备**实时 SLA 追踪**的临床责任分配、结构化 **7 阶段闭环诊疗协同流程**、患者知情理解确认、双向专科转诊交接、基于证据的 **5 重门控结案审核**；配备医生全程监督下的 AI 辅助医患沟通草拟、**处方禁忌症自动安全审查**（肾功能、过敏史、重复用药、妊娠状态）、严格的多院区租户隔离及不可篡改的临床全流程审计日志。
-- **[📅 预约企业级产品演示 →](https://cal.com/brlikhon.tech/discovery)**
+- **[📅 预约企业级产品演示 →](https://cal.com/brlikhon.engineer/discovery)**
 
 ### 4. 📞 Upstra Interpreter — 企业级双向电话实时口译平台
 - **私有化部署商业电话产品：** 面向企业客户服务与跨语言沟通的自托管（Self-Hosted）双向电话实时语音口译系统。
@@ -67,7 +67,7 @@
 
 ### 5. 🌐 实时跨国语音同传平台 (Live Voice Translation Platform)
 - **核心产品功能：** 面向全球分布式高并发场景的实时双向语音对语音翻译平台，支持 **50+ 种国际语言**，可通过网页浏览器与普通手机/电话号码直接接入，端到端响应延迟**低于 300 毫秒**，满足跨国通信与全球客服运营需求。
-- **[📅 预约企业级产品演示 →](https://cal.com/brlikhon.tech/discovery)**
+- **[📅 预约企业级产品演示 →](https://cal.com/brlikhon.engineer/discovery)**
 
 ### 6. 🌱 CropMind、🧠 企业级知识搜索平台、🎙️ 语音呼叫中心与 🏦 金融生物识别及文档智能套件
 - **CropMind 智慧农业多智能体平台：** 荣获 *Google Cloud Gen AI Academy APAC 2026 总决赛* **亚太区 192,660 名参赛者前 10 强 (Top 10)**，提供作物病害视觉诊断、气象产量预测与多语言农技咨询。
@@ -98,7 +98,7 @@
 
 ## 预约企业级产品演示与商务合作
 
-- 📅 **预约 30 分钟实时产品演示 / 架构咨询：** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.tech/discovery)
+- 📅 **预约 30 分钟实时产品演示 / 架构咨询：** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.engineer/discovery)
 - 📧 **商务邮箱：** [bazlikhon@gmail.com](mailto:bazlikhon@gmail.com) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
 - 💬 **WhatsApp / 直线电话：** [+880 1606-549236](https://wa.me/8801606549236)
 - 💼 **领英 (LinkedIn)：** [linkedin.com/in/bazlur-rahman-likhon](https://www.linkedin.com/in/bazlur-rahman-likhon/) · 🌐 **官方网站：** [brlikhon.tech](https://brlikhon.tech)

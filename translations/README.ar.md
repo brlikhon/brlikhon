@@ -20,7 +20,7 @@
 <h1 align="center" dir="rtl">محمد بزلور رحمن ليخون (Md Bazlur Rahman Likhon) — مهندس ذكاء اصطناعي (AI Engineer · Senior AI Engineer · Enterprise Agent Engineer · Senior Cloud and AI Engineer)</h1>
 
 <p align="center">
-  <a href="https://cal.com/brlikhon.tech/discovery"><img src="https://img.shields.io/badge/Request_Enterprise_Demo-Cal.com-111827?style=for-the-badge&logo=calendly&logoColor=38BDF8" alt="احجز عرضاً تجريبياً مباشراً للمنتجات المؤسسية أو استشارة مع محمد بزلور رحمن ليخون" /></a>
+  <a href="https://cal.com/brlikhon.engineer/discovery"><img src="https://img.shields.io/badge/Request_Enterprise_Demo-Cal.com-111827?style=for-the-badge&logo=calendly&logoColor=38BDF8" alt="احجز عرضاً تجريبياً مباشراً للمنتجات المؤسسية أو استشارة مع محمد بزلور رحمن ليخون" /></a>
   <a href="https://www.linkedin.com/in/bazlur-rahman-likhon/"><img src="https://img.shields.io/badge/LinkedIn-1.5K%2B_Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="تواصل عبر LinkedIn" /></a>
   <a href="https://medium.com/@br.likhon"><img src="https://img.shields.io/badge/Medium-Engineering_Articles-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="مقالات هندسة الذكاء الاصطناعي على Medium" /></a>
   <a href="https://wa.me/8801606549236"><img src="https://img.shields.io/badge/WhatsApp-Direct_Chat-059669?style=for-the-badge&logo=whatsapp&logoColor=white" alt="تواصل مباشر عبر WhatsApp" /></a>
@@ -45,7 +45,7 @@
 ## المنتجات المؤسسية الحية (متاحة لطلب عرض تجريبي تنفيذي — Live Demo)
 
 > **🏢 منتجات تجارية تخدم المؤسسات فعلياً:** جميع الأنظمة المعروضة أدناه هي **منتجات مؤسسية إنتاجية تخدم قطاعات الإعلام، الرعاية الصحية، الاتصالات، البنوك، التجزئة، والأمن المؤسسي**. حفاظاً على الملكية الفكرية وسرية العملاء، يتم عرض **مزايا المنتجات وقدرات الحوكمة والعائد التجاري فقط**.  
-> 👈 **لطلب عرض تجريبي مباشر لمؤسستكم:** **[📅 احجز عرضاً تجريبياً عبر Cal.com](https://cal.com/brlikhon.tech/discovery)** أو **[📧 راسلنا عبر البريد الرسمي](mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Demo%20Request%20-%20MENA)**.
+> 👈 **لطلب عرض تجريبي مباشر لمؤسستكم:** **[📅 احجز عرضاً تجريبياً عبر Cal.com](https://cal.com/brlikhon.engineer/discovery)** أو **[📧 راسلنا عبر البريد الرسمي](mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Demo%20Request%20-%20MENA)**.
 
 ### 1. 📰 منصة Ask Prothom Alo — المساعد الإخباري الذكي ومنصة البحث الفوري متعدد الوسائط
 - **النطاق المؤسسي:** يخدم أكبر مؤسسة إعلامية وإخبارية في بنغلاديش بكفاءة إنتاجية عالية.
@@ -60,7 +60,7 @@
 ### 3. 🏥 منصة MedOps CareLoop (HMS) — إدارة المستشفيات والرعاية الصحية المغلقة الحلقة
 - **النطاق المؤسسي:** نظام متكامل لإدارة المستشفيات متعددة الفروع ودعم القرار السريري وصحة السكان.
 - **أبرز المزايا المؤسسية:** يمنع تسرب المرضى بين نتائج الفحوصات غير الطبيعية وتلقي العلاج النهائي؛ رصد تلقائي للنتائج الحرجة، وتعيين المسؤولية الطبية مع **تتبع اتفاقيات مستوى الخدمة (SLA) لحظياً**، ومسار رعاية من **7 مراحل** يشمل مراجعة الطبيب، التحقق من استيعاب المريض، الإحالات التخصصية الثنائية، وإغلاق الحالات عبر **5 بوابات موثقة بالأدلة**، إلى جانب فحص سلامة الوصفات الدوائية وتعارضاتها (وظائف الكلى، الحساسية، ازدواجية العلاج، الحمل) تحت إشراف طبي كامل وسجل تدقيق سريري غير قابل للتلاعب.
-- **[📅 اطلب عرضاً تجريبياً مباشراً ←](https://cal.com/brlikhon.tech/discovery)**
+- **[📅 اطلب عرضاً تجريبياً مباشراً ←](https://cal.com/brlikhon.engineer/discovery)**
 
 ### 4. 📞 منصة Upstra Interpreter — الترجمة الهاتفية المؤسسية ثنائية الاتجاه
 - **النطاق المؤسسي:** منتج هاتفي مؤسسي ذاتي الاستضافة (Self-Hosted) للترجمة الفورية أثناء المكالمات الهاتفية الحية.
@@ -69,7 +69,7 @@
 
 ### 5. 🌐 منصة الترجمة الصوتية الحية (Live Voice Translation Platform)
 - **أبرز المزايا المؤسسية:** ترجمة فورية ثنائية الاتجاه من الكلام إلى الكلام عبر **أكثر من 50 لغة عالمية** بزمن استجابة يقل عن **300 مللي ثانية** عبر المتصفح وأرقام الهواتف المحمولة، مصممة للتعامل مع ملايين الجلسات المتزامنة لقطاعات الاتصالات والأعمال الدولية.
-- **[📅 اطلب عرضاً تجريبياً مباشراً ←](https://cal.com/brlikhon.tech/discovery)**
+- **[📅 اطلب عرضاً تجريبياً مباشراً ←](https://cal.com/brlikhon.engineer/discovery)**
 
 ### 6. 🌱 منصة CropMind & 🌾 منصة McKrishiSheba — حلول الذكاء الاصطناعي الزراعي
 - **CropMind:** حصدت المركز **ضمن أفضل 10 مشاريع من أصل 192,660 مشاركاً** في النهائي الكبير لأكاديمية Google Cloud Gen AI في آسيا والمحيط الهادئ 2026؛ تقدم تشخيصاً بصرياً لأمراض المحاصيل وتوقعات الإنتاجية واستشارات متعددة اللغات.
@@ -103,7 +103,7 @@
 
 ## التواصل وحجز العروض التجريبية والاستشارات المؤسسية
 
-- 📅 **حجز عرض تجريبي للمنتجات أو مكالمة استشارية (30 دقيقة):** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.tech/discovery)
+- 📅 **حجز عرض تجريبي للمنتجات أو مكالمة استشارية (30 دقيقة):** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.engineer/discovery)
 - 📧 **البريد الإلكتروني الرسمي:** [bazlikhon@gmail.com](mailto:bazlikhon@gmail.com) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
 - 💬 **واتساب / هاتف مباشر:** [+880 1606-549236](https://wa.me/8801606549236)
 - 💼 **لينكدإن:** [linkedin.com/in/bazlur-rahman-likhon](https://www.linkedin.com/in/bazlur-rahman-likhon/) · 🌐 **الموقع:** [brlikhon.tech](https://brlikhon.tech)

@@ -20,7 +20,7 @@
 <h1 align="center">মোঃ বজলুর রহমান লিখন (Md Bazlur Rahman Likhon) — AI Engineer · Senior AI Engineer · Enterprise Agent Engineer · Senior Cloud and AI Engineer</h1>
 
 <p align="center">
-  <a href="https://cal.com/brlikhon.tech/discovery"><img src="https://img.shields.io/badge/Request_Enterprise_Demo-Cal.com-111827?style=for-the-badge&logo=calendly&logoColor=38BDF8" alt="এন্টারপ্রাইজ প্রোডাক্ট লাইভ ডেমো বা কনসালটেশন বুক করুন" /></a>
+  <a href="https://cal.com/brlikhon.engineer/discovery"><img src="https://img.shields.io/badge/Request_Enterprise_Demo-Cal.com-111827?style=for-the-badge&logo=calendly&logoColor=38BDF8" alt="এন্টারপ্রাইজ প্রোডাক্ট লাইভ ডেমো বা কনসালটেশন বুক করুন" /></a>
   <a href="https://www.linkedin.com/in/bazlur-rahman-likhon/"><img src="https://img.shields.io/badge/LinkedIn-1.5K%2B_Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="লিঙ্কডইনে যুক্ত হোন" /></a>
   <a href="https://medium.com/@br.likhon"><img src="https://img.shields.io/badge/Medium-Engineering_Articles-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="মিডিয়ামে এআই ইঞ্জিনিয়ারিং প্রবন্ধ পড়ুন" /></a>
   <a href="https://wa.me/8801606549236"><img src="https://img.shields.io/badge/WhatsApp-Direct_Chat-059669?style=for-the-badge&logo=whatsapp&logoColor=white" alt="হোয়াটসঅ্যাপে যোগাযোগ করুন" /></a>
@@ -43,7 +43,7 @@
 ## এন্টারপ্রাইজে চলমান কমার্শিয়াল এআই প্রোডাক্টসমূহ (লাইভ ডেমোর জন্য উপলব্ধ)
 
 > **🏢 প্রোডাকশন এন্টারপ্রাইজ প্রোডাক্ট — লাইভ ডেমোর জন্য অনুরোধ করুন:** নিচের প্ল্যাটফর্মগুলো **সংবাদমাধ্যম, হাসপাতাল ও স্বাস্থ্যসেবা, টেলিকমিউনিকেশন, ব্যাংকিং, রিটেইল এবং কর্পোরেট সিকিউরিটি খাতে সরাসরি সেবা প্রদানকারী কমার্শিয়াল এন্টারপ্রাইজ প্রোডাক্ট**। ক্লায়েন্টের গোপনীয়তা ও প্রোপ্রাইটরি মেধাস্বত্ব (IP) সুরক্ষার স্বার্থে এখানে শুধুমাত্র **প্রোডাক্টের মূল ফিচার, নিরাপত্তা/গভর্ন্যান্স সক্ষমতা এবং ব্যবসায়িক ফলাফল** তুলে ধরা হয়েছে।  
-> 👉 **আপনার প্রতিষ্ঠানের জন্য লাইভ প্রোডাক্ট ডেমো দেখতে:** **[📅 লাইভ ডেমো শিডিউল করুন](https://cal.com/brlikhon.tech/discovery)** &nbsp;|&nbsp; **[📧 ডেমোর জন্য ইমেইল করুন](mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Product%20Live%20Demo%20Request)**
+> 👉 **আপনার প্রতিষ্ঠানের জন্য লাইভ প্রোডাক্ট ডেমো দেখতে:** **[📅 লাইভ ডেমো শিডিউল করুন](https://cal.com/brlikhon.engineer/discovery)** &nbsp;|&nbsp; **[📧 ডেমোর জন্য ইমেইল করুন](mailto:bazlikhon@gmail.com?subject=Enterprise%20AI%20Product%20Live%20Demo%20Request)**
 
 ### ১. 📰 Ask Prothom Alo — এন্টারপ্রাইজ মাল্টিমোডাল এআই নিউজ ও রিয়েল-টাইম সার্চ প্ল্যাটফর্ম
 - **এন্টারপ্রাইজ ডিপ্লয়মেন্ট:** বাংলাদেশের সর্ববৃহৎ সংবাদমাধ্যম প্রতিষ্ঠানের জন্য নির্মিত ও পরিচালিত।
@@ -58,7 +58,7 @@
 ### ৩. 🏥 MedOps CareLoop (HMS) — ক্লোজড-লুপ পপুলেশন হেলথ ও মাল্টি-টেন্যান্ট হাসপাতাল ম্যানেজমেন্ট প্ল্যাটফর্ম
 - **ক্লিনিক্যাল ও হাসপাতাল এন্টারপ্রাইজ প্রোডাক্ট:** অস্বাভাবিক ডায়াগনস্টিক রিপোর্ট শনাক্ত হওয়া থেকে চূড়ান্ত চিকিৎসা গ্রহণ পর্যন্ত রোগীর ড্রপ-অফ বা ফলো-আপ বিচ্ছিন্নতা সম্পূর্ণ দূর করে।
 - **মূল প্রোডাক্ট ফিচারসমূহ:** অস্বাভাবিক টেস্ট রেজাল্টের স্বয়ংক্রিয় শনাক্তকরণ, **রিয়েল-টাইম SLA ট্র্যাকিংসহ** নির্ধারিত ক্লিনিক্যাল দায়িত্ব প্রদান, **৭-ধাপের সমন্বিত চিকিৎসা ওয়ার্কফ্লো**, রোগীর বোধগম্যতা যাচাই, বিশেষজ্ঞ চিকিৎসকদের দ্বিপাক্ষিক রেফারেল হ্যান্ডঅফ এবং **৫-ধাপের প্রমাণভিত্তিক কেস ক্লোজার**; চিকিৎসকের বাধ্যতামূলক তত্ত্বাবধানে ক্লিনিক্যাল ও রোগী যোগাযোগ সহায়তা, **ওষুধের প্রেসক্রিপশন কনট্রাইন্ডিকেশন সেফটি চেক** (কিডনির কার্যকারিতা, অ্যালার্জি, ডুপ্লিকেট থেরাপি ও গর্ভাবস্থা যাচাই), হাসপাতালের ডেটা আইসোলেশন এবং অপরিবর্তনীয় ক্লিনিক্যাল অডিট ট্রেইল।
-- **[📅 এন্টারপ্রাইজ লাইভ ডেমোর অনুরোধ করুন →](https://cal.com/brlikhon.tech/discovery)**
+- **[📅 এন্টারপ্রাইজ লাইভ ডেমোর অনুরোধ করুন →](https://cal.com/brlikhon.engineer/discovery)**
 
 ### ৪. 📞 Upstra Interpreter — এন্টারপ্রাইজ দ্বিমুখী টেলিফোন ইন্টারপ্রিটেশন প্ল্যাটফর্ম
 - **সেলফ-হোস্টেড কমার্শিয়াল টেলিফোনি প্রোডাক্ট:** কাস্টমার ও অপারেটরের মধ্যে সরাসরি ফোন কলে স্বাভাবিক কথোপকথনের মাধ্যমে রিয়েল-টাইম দ্বিমুখী কণ্ঠস্বর অনুবাদ সেবা।
@@ -67,7 +67,7 @@
 
 ### ৫. 🌐 Live Voice Translation Platform — গ্লোবাল রিয়েল-টাইম স্পিচ-টু-স্পিচ অনুবাদ প্ল্যাটফর্ম
 - **মূল প্রোডাক্ট ফিচারসমূহ:** ওয়েব ব্রাউজার এবং মোবাইল/ফোন নাম্বারের মাধ্যমে **৫০টিরও বেশি আন্তর্জাতিক ভাষায়** **৩০০ মিলিসেকেন্ডের কম ল্যাটেন্সিতে** রিয়েল-টাইম দ্বিমুখী কণ্ঠস্বর অনুবাদ সেবা, যা লাখো সমসাময়িক সেশন পরিচালনায় সক্ষম।
-- **[📅 এন্টারপ্রাইজ লাইভ ডেমোর অনুরোধ করুন →](https://cal.com/brlikhon.tech/discovery)**
+- **[📅 এন্টারপ্রাইজ লাইভ ডেমোর অনুরোধ করুন →](https://cal.com/brlikhon.engineer/discovery)**
 
 ### ৬. 🌱 CropMind, 🧠 এন্টারপ্রাইজ সার্চ, 🎙️ বাংলা ভয়েস কল সেন্টার ও 🏦 ব্যাংকিং e-KYC ও ডকুমেন্ট স্যুট
 - **CropMind:** *Google Cloud Gen AI Academy APAC 2026 Grand Finale*-তে **১,৯২,৬৬০ জন প্রতিযোগীর মধ্যে Top 10** অর্জনকারী একমাত্র বাংলাদেশি প্রজেক্ট (ফসলের রোগ নির্ণয়, আবহাওয়াভিত্তিক ফলন পূর্বাভাস ও বহুভাষিক কৃষি পরামর্শ)।
@@ -98,7 +98,7 @@
 
 ## যোগাযোগ ও এন্টারপ্রাইজ প্রোডাক্ট লাইভ ডেমো বুকিং
 
-- 📅 **লাইভ প্রোডাক্ট ডেমো / ৩০ মিনিটের কনসালটেশন কল:** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.tech/discovery)
+- 📅 **লাইভ প্রোডাক্ট ডেমো / ৩০ মিনিটের কনসালটেশন কল:** [cal.com/brlikhon.tech/discovery](https://cal.com/brlikhon.engineer/discovery)
 - 📧 **ইমেইল:** [bazlikhon@gmail.com](mailto:bazlikhon@gmail.com) · [br.likhon@gmail.com](mailto:br.likhon@gmail.com)
 - 💬 **হোয়াটসঅ্যাপ / সরাসরি ফোন:** [+880 1606-549236](https://wa.me/8801606549236)
 - 💼 **লিঙ্কডইন:** [linkedin.com/in/bazlur-rahman-likhon](https://www.linkedin.com/in/bazlur-rahman-likhon/) · 🌐 **ওয়েবসাইট:** [brlikhon.tech](https://brlikhon.tech)
