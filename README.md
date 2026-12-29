@@ -97,6 +97,12 @@ As an **Enterprise Agent Engineer** and **Senior Cloud and AI Engineer**, he spe
 ---
 
 <a id="case-studies"></a>
+## Test a bilingual AI workflow
+
+Give a search assistant two versions of a news report. Ask in Bangla when the event takes place, then switch to English and ask which date was originally announced. Can it cite the correction and still explain the earlier date?
+
+My [nine Bangla and English pilot tests](https://brlikhon.tech/ai-engineer-bangladesh.html#pilot-tests) include a downloadable review sheet for search, voice calls and document extraction. The examples use fictional data so teams can compare demos without sharing customer records.
+
 ## Enterprise-Serving AI Products & Flagship Portfolio
 
 > **🏢 Enterprise Production Systems & Commercial AI Portfolio:** The flagship platforms showcased below are **production enterprise systems** actively serving organizations across news media, healthcare, telecommunications, banking, retail, corporate security, and agriculture. To protect client confidentiality and proprietary intellectual property, **only product capabilities, security/governance standards, and business outcomes are listed publicly** *(proprietary platforms delivered at **[Upstra Communications Limited](https://upstra.com)** are attributed directly to Upstra)*.  
